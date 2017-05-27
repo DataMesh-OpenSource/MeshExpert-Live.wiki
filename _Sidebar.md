@@ -1,6 +1,12 @@
 # Table of Contents
 * [Home][home]
 * [Getting Started][getting_started]
+  - [Main Features](../Getting-Started#main-features)
+  - [Quick Installation](../Getting-Started#quick-installation)
+    + [Install the RIG](../Getting-Started#install-the-rig)
+    + [Install the Workstation](../Getting-Started#install-the-workstation)
+    + [Add License](../Getting-Started#add-license)
+  - [Experience Mixed-Reality](../Getting-Started#experience-mixed-reality)
 * [Product Specifications][product_spec]
 * [User Guide][user_guide]
 * [Developer Guide][dev_guide]
