@@ -8,6 +8,8 @@
     + [Add License](../Getting-Started#add-license)
   - [Experience Mixed-Reality](../Getting-Started#experience-mixed-reality)
 * [Product Specifications][product_spec]
+  - [Licensing Options](../Product-Specifications#licensing-options)
+  - [Apply for Trail](../Product-Specifications#apply-for-trail)
 * [User Guide][user_guide]
 * [Developer Guide][dev_guide]
 * [METoolkit-Developer-Manual][METoolkit_manual]
