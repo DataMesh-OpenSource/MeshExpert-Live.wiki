@@ -2,7 +2,7 @@ Welcome to the **MeshExpert Live!** wiki!
 
 Wanna try **MeshExpert Live!** out? Check out the [MeshExpert Live! Getting Started](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started "Getting Started") for a quick start!
 
-Need more info about the **MeshExpert Live!** product? Here is the [MeshExpert Live! Production Specifications](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Production-Specifications "MeshExpert Live! Production Specifications").
+Need more info about the **MeshExpert Live!** product? Here is the [MeshExpert Live! Product Specifications](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Product-Specifications "MeshExpert Live! Product Specifications").
 
 If you are looking for a complete manual, refer to the [MeshExpert Live! User Guide](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/User-Guide "MeshExpert Live! User Guide").
 
