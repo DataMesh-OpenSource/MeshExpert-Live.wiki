@@ -19,6 +19,22 @@ Currently we offer five licensing options with various product specifications to
 >  * Yearly Payment = 10 Monthly Payment
 >  * Business OTP = 16 Monthly Payment
 >  * OTP covers 2 years of upgrade
->  * Contact Sales by Email: service@datamesh.com
+
+You can choose the version most suitable for your needs. For obtaining a license, please contact us by Email: service@datamesh.com.
 
 ## Apply for Trail
+
+As for any organization or individual that uses ME-Live! for the first time, we offer a limited trial. You can try ME-Live! free as a standalone minimal installation for 30 days. For a trail license, please fill in the form below and send it to service@datamesh.com, and we will reply your request as soon as we can.
+
+| Item | Please make sure the correctness of the information in this form |
+|:---:|:---:| 
+| Company name   | |
+| Company address |    |
+| Company telephone  |    |
+|  Company website |    |
+|  Contact |     |
+|  Contact phone |   |
+|  Contact Email |    |
+|  Brief description of trial purpose |   |
+
+Please make sure the information in the form is valid, so that you can get quick response when you need support.
