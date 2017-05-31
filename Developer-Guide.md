@@ -268,5 +268,23 @@ public class GettingStartedSample : MonoBehaviour, IMessageHandler
 + Click App in the scene and check its Inspector Panel.
 + Drag Cube in the scene to Cube Property on Panel as demonstrated in the following picture:
 
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26623909/d198c5f2-4621-11e7-92c8-6594245976af.png" width="500">
+<p align="center"><em>Object Property Setting</em></p>
+</p>
 
+#### Operational Testing
 
++ Release apps to Hololens (specific methods are in official software documents)
++ Check HoloLens Wi-Fi setting to ensure the machine in which MeshExpert has been installed and it are in the same LAN.
++ Check MeshExpert Server to ensure its normal starting.
++ Operate apps on Hololens
++ After starting, you will see a cube in front of your eyes.
++ Start apps in Unity and then move or revolve the cube in Scene.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26624011/29ee5596-4622-11e7-95dc-afedabdd64fc.png" width="500">
+<p align="center"><em>Cube</em></p>
+</p>
+
++ Check the cube in Hololens and you will see the cube in Unity and it is moving synchronously.
