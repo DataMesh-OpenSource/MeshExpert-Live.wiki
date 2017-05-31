@@ -27,57 +27,42 @@ MeshExpert Live! is a real-time Mixed-Reality (MR) filming and show product deve
 
 ## Quick Installation
 
-balabala balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-balabala
-
-
 ### Install the RIG
+It's recommended to use RIG kit offered by DataMesh to gain access to the best experience and convenience. The suite can be easily dissembled and assembled, but it's required that we should fix the complete set of device firmly so as to reduce unstable factors , such as shake, when we use it.
+
+RIG kit offered by DataMesh has been equipped with all necessary software in advance.
+
+The assembly process of RIG kit is demonstrated in the "Rig Assembly Diagram" and steps are as follows:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26612913/683f5472-45ea-11e7-9c6c-5b6be96fd6bd.png" height="500">
+<p align="center"><em>Rig Assembly Diagram</em></p>
+</p>
+
+1. Fix HoloLens on the dedicated fixed mount.
+2. Install fixed module of hot shoe of HoloLens's fixed mount on the bottom of the fixed mount.
+3. Place tripod and fix digital camera on the head of tripod.
+4. Fix hot shoe connector on the hot shoe interface of the camera.
+5. Connect fixed module of hot shoe of HoloLens's fixed mount to the connector and screw it up.
 
 ### Install the Workstation
+
+It's recommended to use the work station device offered by DataMesh to gain access to the best experience. 
+The work station device offered by DataMesh has been equipped with all necessary software in advance.
+
+Steps of access to work station are as follows(see in Picture "ME Live! Workstation Connection Diagram"):
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26613751/dda03868-45ee-11e7-8afc-b2a4a97f0a32.png" width="600">
+<p align="center"><em>ME Live! Workstation Connection Diagram</em></p>
+</p>
+
+1. Connect output interface of HDMI of the camera to input interface of HDMI of work station's video card by using the HDMI connecting wire.(Micro HDMI - HDMI).
+2. Connect Micro USB interface of HoloLens to USB3.0 interface of work station(optional for the convenience of USB debugging and charging) by using USB cable（Micro USB - USB）.
+3. Connect Lan interface of work station to that of Router by using cable.
+4. Connect output interface of HDMI of work station's video card to screen on which pictures are required to be displayed by using HDMI connecting wire.（HDMI - HDMI）
+5. Add Router's Wi-Fi to HoloLens network settings.
+
 
 ### Add License
 
