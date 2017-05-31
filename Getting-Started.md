@@ -100,7 +100,7 @@ Use your finger to tap a planet to zoom in, and you can observe it with great de
 <img src="https://cloud.githubusercontent.com/assets/7636848/26614752/b9677dfc-45f4-11e7-97fa-48bee1a574ec.png" width="500">
 </p>
 
-Moreover, you can interact with virtual planets with simple gestures: rotate planets with horizontal drag and room planets in and out with vertical drag.
+Moreover, you can interact with virtual planets with simple gestures: rotate planets with horizontal drag and zoom planets in and out with vertical drag.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/7636848/26614771/cb5d520c-45f4-11e7-8478-7ef281a6c459.png" width="500">
