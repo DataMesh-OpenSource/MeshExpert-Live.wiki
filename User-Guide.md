@@ -7,15 +7,17 @@ Live! is composed of two parts:
   * <b>Live Rig</b>: a set of movable video device with a function of getting  video and location information of the real world.
   * <b>Live WorkStation</b>: a graphic work station with high performance used for carrying out holographic program and synthesizing holographic video in real time.
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" height="500">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" width="500">
 <p align="center"><em>ME-Live! System Structure</em></p>
 </p>
+
 ## How It Works
+
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" height="500">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26623110/4165487c-461f-11e7-8182-a06471b19726.png" width="500">
 <p align="center"><em>ME-Live! Inner Workings</em></p>
 </p>
-ME Live! includes collaboration and live streaming. Multiple devices can deliver messages to each other in collaboration by HoloServer so as to achieve real-time synchronization of scenes on these devices;  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by Hololens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
+ME-Live! includes collaboration and live streaming. Multiple devices can deliver messages to each other in collaboration by HoloServer so as to achieve real-time synchronization of scenes on these devices;  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by HoloLens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
 ## RIG Installation
 ### Function
 Rig is used for getting the real-life pictures and some location information and delivering this information to Workstation to carry out real-time synthesis.
@@ -29,6 +31,14 @@ Remark: HoloLens is responsible for providing site position information.  If oth
 ### Assembly
 Assembly is aimed to fixing the complete set of device firmly so as to reduce unstable factors, such as shake, when using it.
 Ways of assembly and connection will be different as requirements for site and devices chosen are different. If devices not recommended are chosen, please adjust the way of connection by yourselves.
+
+| Item                 | Function           |   specification   |
+|:--------------------:|:------------------|:-----------------------------------|
+|<b>HoloLens stand</b>        |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
+|<b>Digital camera</b>        |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
+|<b>Tripod/head</b>           |Support camera and HoloLens firmly|                       |
+|<b>Other sccessories</b>     |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+
 ### Installation of Relevant Rig Software
 A kind of app is required to be installed on HoloLens to send necessary messages to Workstation.
 This program is generally used as it can be a match for any Live! Workstation app developed by METoolkit.
