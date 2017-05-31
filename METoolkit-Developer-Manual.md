@@ -32,11 +32,32 @@ Through an integrated entrypoint provided by METoolkit, users are able to import
 
 ### Code Integration
 
-1. MEHoloEntrance will automatically run and initialize after the app started. But before initialization, the system is not ready for use. Therefore, developers should check the 'HasInit' property in code and wait until its value turned to 'true' before any other operations.
-2. Demo codes are as follows:
+MEHoloEntrance will automatically run and initialize after the app started. But before initialization, the system is not ready for use. Therefore, developers should check the 'HasInit' property in code and wait until its value turned to 'true' before any other operations.
+
+Demo codes are as follows:
 
 ```C#
+using System.Collections;
+using UnityEngine;
+using DataMesh.AR;
+public class MainApp : MonoBehaviour
+{
+    // Use this method to initialize
+    void Start()
+    {
+        StartCoroutine(WaitForInit());
+    }
 
+    private IEnumerator WaitForInit()
+    {
+        MEHoloEntrance entrance = MEHoloEntrance.Instance;
+        while (!entrance.HasInit)
+        {
+            yield return null;
+        }
+        // Todo: Begin your logic
+    }
+}
 ```
 
 
