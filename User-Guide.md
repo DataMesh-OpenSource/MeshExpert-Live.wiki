@@ -16,6 +16,7 @@ Live! is composed of two parts:
 <p align="center"><em>ME-Live! Inner Workings</em></p>
 </p>
 ME-Live! includes collaboration and live streaming. Multiple devices can deliver messages to each other in collaboration by HoloServer so as to achieve real-time synchronization of scenes on these devices;  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by HoloLens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
+
 ## RIG Installation
 ### Function
 Rig is used for getting the real-life pictures and some location information and delivering this information to Workstation to carry out real-time synthesis.
