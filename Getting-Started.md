@@ -53,7 +53,7 @@ The work station device offered by DataMesh has been equipped with all necessary
 Steps of access to work station are as follows(see in Picture "ME Live! Workstation Connection Diagram"):
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/7636848/26613751/dda03868-45ee-11e7-8afc-b2a4a97f0a32.png" width="600">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26613751/dda03868-45ee-11e7-8afc-b2a4a97f0a32.png" width="500">
 <p align="center"><em>ME Live! Workstation Connection Diagram</em></p>
 </p>
 
@@ -65,5 +65,16 @@ Steps of access to work station are as follows(see in Picture "ME Live! Workstat
 
 
 ### Add License
+
+You need to add a license to activate full corresponding functionalities of ME-Live! before use.
+
+Open the browser on the ME-Live! workstation (Edge and Chrome are preferable) to visit *http://localhost/admin*. Note that you need to install MeshExpert supporting software, the **MeshExpert Suite**, before adding a license if the workstation is assembled by yourself. As for installation of MeshExpert Suite, please refer to [User Guide](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/User-Guide "MeshExpert Live! User Guide") for ME Live!
+
+Once you opened *http://localhost/admin*, you can upload your license file via the "Adding License" page as shown below. If you haven't obtain a license yet, please contact *service@datamesh.com* for a trial or commercial license.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26614128/15c10acc-45f1-11e7-95ab-7b5610192370.png" width="500">
+<p align="center"><em>Adding License</em></p>
+</p>
 
 ## Experience Mixed-Reality
