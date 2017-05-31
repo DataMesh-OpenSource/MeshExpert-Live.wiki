@@ -65,8 +65,8 @@ If you need to assemble Workstation by yourselves, please refer to the following
 
 | item                   | specification               |   remark   |
 |:----------------------:|:----------------------------|:-----------------------------------|
-|**CPU              |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
-|**GPU              |Nvidia GeForce GTX 1070 or above|1.	GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported.
+|##CPU              |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
+|##GPU              |Nvidia GeForce GTX 1070 or above|1.	GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported.
 2.	GTX1070 single cassette is in support of 1080P video transcoding with eight-time rate.
 3.	AMD video card is not supported at present.
 |
@@ -193,6 +193,16 @@ Choose installation package and click Add Dependency to add attachment (if neces
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26625932/3008d2f2-4628-11e7-911d-f59160d5896d.png" width="500"><p align="center">
+
+Click Go to upload with the speed on display. Then wait for the status of return to upload and installation.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26626301/6402794a-4629-11e7-8c8d-78eff7451595.png" width="500"><p align="center">
+
+After installation, uploaded apps can be displayed in Application
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26626329/803147e0-4629-11e7-8d09-b8939ca356e7.png"><p align="center">
 
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
