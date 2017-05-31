@@ -178,6 +178,21 @@ Click Delete to strip the device of occupation of license.
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26625694/79e99eca-4627-11e7-9e85-877711462243.png" width="500"><p align="center">
 ## App Management
+### Release
+Visit http://localhost/admin and choose Application. Release apps that have been packaged in App Center for the convenience of managing and installing them in HoloLens.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625837/ece6545e-4627-11e7-8299-d80eb9b3b4bc.png" width="500"><p align="center">
+
+Click Add Application Button
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625902/1ace8724-4628-11e7-93bb-5c6a64709648.png" width="500"><p align="center">
+
+Choose installation package and click Add Dependency to add attachment (if necessary), then click Go to release apps. After that, you can manage them, including deletion, installation, update to the specified devices.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625932/3008d2f2-4628-11e7-911d-f59160d5896d.png" width="500"><p align="center">
 
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
