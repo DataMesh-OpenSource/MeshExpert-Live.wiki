@@ -1,5 +1,3 @@
-This is the User Guide.
-
 ## Overview
 ME-Live! includes a complete set of hardware, support software and apps. The guide will firstly give description of specification of hardware device and its installation method; then it will introduce method of operating the system, including license installation and management, management of HoloLens device and app installation and management; lastly it will show demo apps inherently installed in the system.
 ## System Structure
