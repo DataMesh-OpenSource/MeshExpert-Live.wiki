@@ -80,7 +80,7 @@ Once you opened *http://localhost/admin*, you can upload your license file via t
 Upon finished, you will see your license information in the "License" tab as demonstrated below, which reveals the detailed information about your licensing.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/7636848/26614237/a8695c26-45f1-11e7-9fe3-18b083e06189.png" width="500">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26615583/6bb98270-45fa-11e7-9fdd-a6204d160b02.png" width="500">
 <p align="center"><em>License Information</em></p>
 </p>
 
