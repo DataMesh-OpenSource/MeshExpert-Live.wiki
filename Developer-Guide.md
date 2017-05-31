@@ -39,7 +39,7 @@ Except MeshExpert system suite, Live Workstation can directly serve as the devel
 | Memory | >= 8GB |
 | Hard disk space | >= 100GB; SSD recommended |
 
-As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](TODO)
+As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started#install-the-rig)
 
 Developers can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
 
