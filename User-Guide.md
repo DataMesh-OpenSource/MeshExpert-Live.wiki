@@ -39,6 +39,12 @@ Ways of assembly and connection will be different as requirements for site and d
 |<b>Tripod/head</b>           |Support camera and HoloLens firmly|                       |
 |<b>Other sccessories</b>     |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
 
+The assembly process of RIG suite is demonstrated in Picture 3 and steps are as follows:
+1. Fix HoloLens on the stand especially used for it.
+2. Install fixed module of hot shoe of HoloLens’s stand on the bottom of the stand.
+3. Place tripod and fix digital camera on the head of tripod.
+4. Fix hot shoe connector on the hot shoe of the camera.
+5. Connect fixed module of hot shoe of HoloLens’s stand to the connector and screw it up.
 ### Installation of Relevant Rig Software
 A kind of app is required to be installed on HoloLens to send necessary messages to Workstation.
 This program is generally used as it can be a match for any Live! Workstation app developed by METoolkit.
