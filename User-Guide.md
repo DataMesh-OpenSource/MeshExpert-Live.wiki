@@ -202,7 +202,16 @@ Click Go to upload with the speed on display. Then wait for the status of return
 After installation, uploaded apps can be displayed in Application
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/17921380/26626329/803147e0-4629-11e7-8d09-b8939ca356e7.png"><p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26626329/803147e0-4629-11e7-8d09-b8939ca356e7.png" width="500"><p align="center">
+
+### Update
+On Application page, click Update which calls for uploading apps with the same name but not of the same version. The program will check it and change the version in Application.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26626578/3ba82c82-462a-11e7-93b9-c9e3cb67ac04.png" width="500"><p align="center">
+
+Update is in support of replacing apps with the same name.
+
 
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
