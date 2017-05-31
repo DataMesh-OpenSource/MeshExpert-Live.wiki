@@ -149,6 +149,22 @@ On the condition that your HoloLens and Server are in the same network segment (
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26625232/108c82fe-4626-11e7-9e56-6d46cddd3e4a.png" width="500">
 
+Input PIN and user name and password to be set up as well as confirm the password. Then click Pair.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625333/6250a142-4626-11e7-8ee0-79099789c836.png" width="500">
+
+And conduct relevant operations on it.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625405/9006a488-4626-11e7-8c8b-f8e9d73f3b6f.png" width="500">
+
+If the device is not paired at first time, just input user name and password.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625462/bfccb2ca-4626-11e7-825c-e431ea089f03.png" width="500">
+
+If you forget the password, you can reset it by clicking Forget your account.
 ## App Management
 
 ## Uninstall
