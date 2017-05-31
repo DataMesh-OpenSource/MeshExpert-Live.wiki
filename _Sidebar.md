@@ -1,15 +1,15 @@
 # Table of Contents
 * [Home][home]
 * [Getting Started][getting_started]
-  - [Main Features](../Getting-Started#main-features)
-  - [Quick Installation](../Getting-Started#quick-installation)
-    + [Install the RIG](../Getting-Started#install-the-rig)
-    + [Install the Workstation](../Getting-Started#install-the-workstation)
-    + [Add License](../Getting-Started#add-license)
-  - [Experience Mixed-Reality](../Getting-Started#experience-mixed-reality)
+  - [Main Features](../wiki/Getting-Started#main-features)
+  - [Quick Installation](../wiki/Getting-Started#quick-installation)
+    + [Install the RIG](../wiki/Getting-Started#install-the-rig)
+    + [Install the Workstation](../wiki/Getting-Started#install-the-workstation)
+    + [Add License](../wiki/Getting-Started#add-license)
+  - [Experience Mixed-Reality](../wiki/Getting-Started#experience-mixed-reality)
 * [Product Specifications][product_spec]
-  - [Licensing Options](../Product-Specifications#licensing-options)
-  - [Apply for Trail](../Product-Specifications#apply-for-trail)
+  - [Licensing Options](../wiki/Product-Specifications#licensing-options)
+  - [Apply for Trail](../wiki/Product-Specifications#apply-for-trail)
 * [User Guide][user_guide]
 * [Developer Guide][dev_guide]
 * [METoolkit-Developer-Manual][METoolkit_manual]
