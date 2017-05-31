@@ -23,7 +23,7 @@ MeshExpert Live! is a real-time Mixed-Reality (MR) filming and show product deve
 > By connecting to our social cloud services, you can share your photos and videos of the captured mixed-reality shows to a wide range of social networks such as Facebook, Twitter, Wechat, Weibo, etc., either to promote your brand or to amaze your friends.
 
 * **Developer Support**
-> With the aid of the free opensource METoolkit and SDKs, anyone who wants to create his/her apps can easily make it work and enjoy the powerful features of ME-Live!. All developers can access our technical guidance meterials, seek help from our forums, and gain our technical support.
+> With the aid of the free opensource METoolkit and SDKs, anyone who wants to create his/her apps can easily make it work and enjoy the powerful features of ME-Live!. All developers can access our technical guidance materials, seek help from our forums, and gain our technical support.
 
 ## Quick Installation
 
