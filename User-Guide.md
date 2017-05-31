@@ -121,6 +121,10 @@ After adding, click License in the left column when the page turns, then you wil
 
 ### Managing
 You can manage your License on License interface, including its update, deletion and on-line subscription renewal.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625004/5c8f8526-4625-11e7-84bc-8b5eb88b5e47.png" width="500">
+
 If your original License has been outdated or you have already bought a new License, you can update it through License Update.
 You can delete your current License through License Deletion.
 ## Device Management
@@ -128,8 +132,23 @@ You can manage HoloLens, app release and installation, License functions and par
 ### Adding
 Device management part provides operations of adding, deletion and management on HoloLens and other devices. Specific operations are as follows:
 On the condition that legal License is acquired and added, you shall visit http://<YOUR_SERVER_IP>/admin and you will see a page similar to the following one:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625097/aa48be18-4625-11e7-80fb-490162210a9a.png" width="500">
+
 Click Add device Button, you will see the following page:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625128/c4b2f174-4625-11e7-8bd3-f4af560e5bff.png" width="500">
+
 On the condition that your HoloLens and Server are in the same network segment (usually connected to the same Router) and can mutually send messages, you shall fill in IP address of your HoloLens and click Next Button. If it is your first time to add the device, you will see the following page and PIN code in HoloLens at the same time.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625182/e5c488fa-4625-11e7-854e-64383e5d8137.png" width="500">
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26625232/108c82fe-4626-11e7-9e56-6d46cddd3e4a.png" width="500">
+
 ## App Management
 
 ## Uninstall
