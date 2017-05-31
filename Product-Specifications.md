@@ -19,5 +19,6 @@ Currently we offer five licensing options with various product specifications to
 >  * Yearly Payment = 10 Monthly Payment
 >  * Business OTP = 16 Monthly Payment
 >  * OTP covers 2 years of upgrade
+>  * Contact Sales by Email: service@datamesh.com
 
 ## Apply for Trail
