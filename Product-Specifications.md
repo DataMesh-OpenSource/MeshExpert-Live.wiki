@@ -37,4 +37,4 @@ As for any organization or individual that uses ME-Live! for the first time, we 
 |  Contact Email |    |
 |  Brief description of trial purpose |   |
 
-Please make sure the information in the form is valid, so that you can get quick response when you need support.
+Please make sure the information in the form is valid, so that you can get a quick response when you need support.
