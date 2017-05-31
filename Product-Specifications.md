@@ -3,7 +3,7 @@
 Currently we offer five licensing options with various product specifications to meet different needs. You can purchase the Business, Team, and Enterprise versions one time, or choose a monthly or yearly subscription plan. See the detailed licensing options in the table below.
 
 |                                  | Developer  |  Pro | Business  |  Team |  Enterprise |
-|:--------------------------------:|---|---|---|---|---|
+|:--------------------------------:|:---:|:---:|:---:|:---:|:---:|
 |  **Monthly**                     | 79  | 129  | 199  | 549  |  N/A |
 |  **Yearly**                      | 790  | 1290  | N/A  | N/A  |  Contact Sales |
 |  **One Time (OTP)**              |  N/A  |   N/A |  3184 |  8784 | Contact Sales  |
