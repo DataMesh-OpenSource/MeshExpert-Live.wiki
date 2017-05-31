@@ -245,20 +245,60 @@ When users choose app programs to be installed, the system will change parameter
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26627737/05251cac-462e-11e7-946d-a464e8f59816.png" width="500"><p align="center">
 
+* Upgrade
+When the installed apps in hololens calls for update, we shall click Update and update them to the latest versions in Application.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658751/d1a45e3a-469e-11e7-80c8-4da0764c278e.png" width="500"><p align="center">
+
+* Configuration
+If  the current Server Ip of users  changes, we shall click Configure to change the field value of Server_Url, Share_Anchor_Url.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658793/02051f24-469f-11e7-868f-d77ccb526029.png" width="500"><p align="center">
+
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
-Remark: Uninstall MeshExpert will result in removal of all data, including app data and License.  If these data are very important to you, please be sure to make a back-up.
+> Remark: Uninstall MeshExpert will result in removal of all data, including app data and License.  If these data are very important to you, please be sure to make a back-up.
 ## Built-in Apps
 ### SolarSystemExplorer
 We have installed a built-in app as an example for your reference.  In the example, we have achieved the most fundamental sharing and scene synchronization of spatial anchors.
 We will introduce to you details about how to use this app in the following part:
 Open SolarSystemExplorer App, you will see the whole solar system in front of your eyes:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658886/9908243e-469f-11e7-9bc8-d9673bd59f0b.png" width="500"><p align="center">
+
 Click a certain planet and you will be able to exclusively observe it:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658907/b1ee84fc-469f-11e7-8574-3e7826376a77.png" width="500"><p align="center">
+
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658925/c3ef140a-469f-11e7-872f-9f8266e83238.png" width="500"><p align="center">
+
 You can revolve and scale the whole scene at any time. As long as you click and carry out Horizon (revolving) and Squareness (scaling), the most fundamental interaction will be achieved.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658941/e06c5930-469f-11e7-901d-6177ec15f10a.png" width="500"><p align="center">
+
 You can speak “Open Menu” to find the concealed menu so as to adjust and share World Anchor. The operation is divided into three parts “move WorldAnchor”, “upload WorldAnchor” and “downloads WorldAnchor.” which is to acquire and synchronize information from Server; “upload WorldAnchor” is to upload to Server with world anchors in the current HoloLens as criteria. “Move WorldAnchor” is to carry out upload to synchronize adjusted scenes to Server after adjusting the position of scenes at present.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658969/f8634742-469f-11e7-88d9-2a8726b6d73b.png" width="500"><p align="center">
+
 Steps of moving spatial anchors are as follows:
 1) Enter Anchor adjustment model by “Change Anchor” in the concealed menu. Then you will see the whole galaxy with an enclosed box outside and a blue crystalline is displayed on the benchmark position to demonstrate  position of the galaxy Anchor.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658986/12510950-46a0-11e7-8ec7-9a0d7127d59f.png" width="500"><p align="center">
+
 2) Fix your eyes on enclosed box and Air Tap, The object’s enclosed box will turn color and glitter and three Square Buttons will be displayed above the core crystalline at the same time.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26658996/2cc15f38-46a0-11e7-85e3-bc526203e40e.png" width="500"><p align="center">
+
 3) Fix your eyes on “Gaze” Button and Air Tap, you will enter the eyesight movement model and the surrounding environmental net will be displayed in Hololens. The whole object will move as users move their eyes and stay in the environmental net position currently gazed at.
 i. If there is no environmental net in the currently-gazed position, then the object will float in the direction of eyes three meters away.
 ii. Air Tap again and you will exit the eyesight movement model. Then re-choose the status of the object.
