@@ -30,6 +30,16 @@ Through an integrated entrypoint provided by METoolkit, users are able to import
 3. **NOTE:** there are module dependencies such that the use of some modules demands some other modules to be present. For instance, when Live module is checked, Anchor and Input modules will be checked automatically and can not be unchecked.
 4. As for the detailed usage of these modules, please refer to their corresponding instructions later in this section.
 
+### Code Integration
+
+1. MEHoloEntrance will automatically run and initialize after the app started. But before initialization, the system is not ready for use. Therefore, developers should check the 'HasInit' property in code and wait until its value turned to 'true' before any other operations.
+2. Demo codes are as follows:
+
+```C#
+
+```
+
+
 ## WorldAnchor Controller Module
 
 ## Multi-Input Manager Module
