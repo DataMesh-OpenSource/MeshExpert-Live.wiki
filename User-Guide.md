@@ -204,7 +204,7 @@ After installation, uploaded apps can be displayed in Application
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26626329/803147e0-4629-11e7-8d09-b8939ca356e7.png" width="500"><p align="center">
 
-### Update
+### Upgrade
 On Application page, click Update which calls for uploading apps with the same name but not of the same version. The program will check it and change the version in Application.
 
 <p align="center">
@@ -212,6 +212,27 @@ On Application page, click Update which calls for uploading apps with the same n
 
 Update is in support of replacing apps with the same name.
 
+### Deletion
+Click Delete to remove apps.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627450/1d5bc4c0-462d-11e7-9465-2833590a4673.png" width="500"><p align="center">
+
+### Install and Uninstall
+Click More to start, stop, restart, install, uninstall, upgrade sand change configuration.
+* Start
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627563/77ef3778-462d-11e7-9c27-b881caa7fddd.png" width="500"><p align="center">
+
+* Stop
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627577/89a66f7c-462d-11e7-879d-e8d73ada8df6.png" width="500"><p align="center">
+
+* Restart
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627658/c74de0f8-462d-11e7-8374-15d7f9c778d5.png" width="500"><p align="center">
 
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
