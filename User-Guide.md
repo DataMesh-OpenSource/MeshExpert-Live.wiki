@@ -32,12 +32,12 @@ Remark: HoloLens is responsible for providing site position information.  If oth
 Assembly is aimed to fixing the complete set of device firmly so as to reduce unstable factors, such as shake, when using it.
 Ways of assembly and connection will be different as requirements for site and devices chosen are different. If devices not recommended are chosen, please adjust the way of connection by yourselves.
 
-| Item                 | Function           |   specification   |
+| item                 | Function           |   specification   |
 |:--------------------:|:------------------|:-----------------------------------|
-|<b>HoloLens stand</b>        |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
-|<b>Digital camera</b>        |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
-|<b>Tripod/head</b>           |Support camera and HoloLens firmly|                       |
-|<b>Other sccessories</b>     |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|** HoloLens stand        |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
+|** Digital camera        |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
+|** Tripod/head           |Support camera and HoloLens firmly|                       |
+|** Other sccessories     |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
 
 The assembly process of RIG suite is demonstrated in Picture 3 and steps are as follows:
 1. Fix HoloLens on the stand especially used for it.
@@ -62,20 +62,63 @@ Remark: please confirm whether the app version is a match for the version of MET
 ### Hardware Requirements
 To meet the need of 3D synthesis and recording of ME Live！, Workstation is required to be capable of certain calculations. Standard Workstation suite offered by DataMesh is preferred.
 If you need to assemble Workstation by yourselves, please refer to the following recommended hardware specifications.
+
+| item                   | specification               |   remark   |
+|:----------------------:|:----------------------------|:-----------------------------------|
+|**CPU              |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
+|**GPU              |Nvidia GeForce GTX 1070 or above|1.	GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported.
+2.	GTX1070 single cassette is in support of 1080P video transcoding with eight-time rate.
+3.	AMD video card is not supported at present.
+|
+|**Mainboard        |Support camera and HoloLens firmly|                       |
+|**Memory           |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|**Hard disk        |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|**Operating system |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
 ### Assembly Steps
 Workstation access steps are as follows:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624534/bf87b4ac-4623-11e7-9001-07d93508f5bf.png" width="500">
+<p align="center"><em>ME-Live! Workstation Connection Diagram</em></p>
+</p>
+
+1. Connect output interface of HDMI of the camera to input interface of HDMI of Workstation’s video card by using the HDMI connecting wire (Micro HDMI - HDMI).
+2. Connect Micro USB interface to USB3.0 interface of Workstation (optional for the convenience of USB debugging and charging) by using USB wire（Micro USB - USB）.
+3. Connect Lan interface of Workstation to that of Router by using netting wire.
+4. Connect output interface of HDMI of Workstation’s video card to screen on which pictures are required to be displayed by using HDMI connecting wire.（HDMI - HDMI）
+5. Add Router’s Wi-Fi to HoloLens.
 ### Usage Guide for MeshExpert Installer
 Installation steps are as follows:
 1) Open MeshExpert Installer.exe and install according to guide.  If an old version has ever been installed, please unload it.
 2) Restart the system or open Start MeshExpert in DataMesh Catalog on Satrt Menu to restart service.
 After installation, DataMesh Catalog will be produced on Start Menu, including relevant operations on Re start and Stop service as well as some demo programs. Click Start Service of MeshExpert, wait for a while and open the browser, input localhost, then click Enter.  If there is a log-in page, you succeed to start service.
 Stop and Restart service can be achieved by respectively clicking Stop MeshExpert and Restart MeshExpert in DataMesh Catalog.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624704/45838afe-4624-11e7-8132-aa1a492c7060.png" </p>
+
 If video compression is included in the program, GPU compression shall be in default use. If the machine does not have a video card or cannot use GPU for other reasons, we can conduct CPU video compression by changing configuration The method is:enter Installation Catalog and set C:\Program Files\MeshExpert by default, then enter HoloServer\hlstrans\configs,
-Open config.toml Document, find ‘use_gpu’ option and modify its number to be false. 
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624857/cecb141c-4624-11e7-8d3d-9d6562d508c1.png" width="500">
+
+Open config.toml Document, find ‘use_gpu’ option and modify its number to be false.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624884/e4f40b9a-4624-11e7-8880-a1d926487f33.png" width="500">
+
 ## License Management
 ### Adding
 Visit http://localhost/admin and you will enter the interface of Adding License as follows. Choose your license document and upload it so as to activate function. If license is still unavailable, please contact service@datamesh.com.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624939/1bf7ebde-4625-11e7-9041-33c7c065e4bc.png" width="500">
+
 After adding, click License in the left column when the page turns, then you will see your License information as depicted in the following picture, and you can manage your License here, including update and deletion.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26624973/3ff8609a-4625-11e7-82ac-d4742a526059.png" width="500">
+
 ### Managing
 You can manage your License on License interface, including its update, deletion and on-line subscription renewal.
 If your original License has been outdated or you have already bought a new License, you can update it through License Update.
