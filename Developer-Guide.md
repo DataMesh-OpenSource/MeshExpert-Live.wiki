@@ -10,7 +10,7 @@
 + Multi-device graphic collaboration
 + App installation and management
 
-> METoolkit provides not only multiple APIs could be used to communicate with MeshExpert, but also common modules. METoolkit will give you an idea of how things are working with MeshExpert, which helps you to design and develop your own collaborated application. 
+> METoolkit provides not only multiple APIs could be used to communicate with MeshExpert, but also common modules. METoolkit will give you an idea of how things are working internally, which helps you to design and develop your own collaborated application.
 
 > This chapter will introduce details about how to use ME Live! to conduct one-stop app development, adjustment, installation, and management. The whole ME Live! is composed of two parts: MeshExpert system suite and METoolkit development tool. MeshExpert is to provide developers with ME Live!  Basic service platform, including synchronously uploading resources, multi- device graphic collaboration and app installation and management; METoolkit provides packaging of the interface which conducts communication with MeshExpert and abstract some public app modules for the convenience of design and development of collaborated apps by users. (remove this paragraph later)
 
