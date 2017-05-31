@@ -16,7 +16,7 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 
 ## Development Environment
 
-It’s recommended to install a single ME Live! development environment module and the basic requirements for software and hardware  in development environment are as follows:
+It’s recommended to install a single ME-Live! development environment module. The basic requirements for software and hardware are as follows:
 
 ### Hardware Requirement
 
@@ -26,7 +26,7 @@ For the convenience of adjusting MR apps in development, developer version must 
 |:---:|:---:|:---:|:---:|
 | Live Workstation host | One set | Install MeshExpert system suite and establish Live Workstation | Required |
 | Live Rig | One set | Synthesize MR graphic images | Required |
-| HoloLens | At least one set | Release MR apps as synchronous terninal adjustment | Required |
+| HoloLens | At least one set | Release MR apps as synchronous terminal adjustment | Required |
 | Surface | Optional | Release UWP apps as synchronous terminal adjustment | Optional |
 | IPhone/IPad | Optional | Adjust and release IOS VR apps | Optional |
 | Android | Optional | Adjust and release Android apps | Optional |
@@ -59,7 +59,7 @@ Based on 64-digit Windows 10, ME-Live! is not in support of Home Edition version
 
 #### Unity
 
-Please use Unity 5.5 or later to develop your apps. It’s recommended to use Unity 5.5.1. Please visit Unity Web to download all kinds of it. As for Unity installation and usage, please refer to the corresponding versions in Unity Documentation. (mark to edit)
+Please use Unity 5.5 or later to develop your apps. It’s recommended to use Unity 5.5.1. Please visit Unity Web to download all kinds of it. As for Unity installation and usage, please refer to the corresponding versions in Unity Documentation. 
 
 #### Visual Studio 2015 V3
 
@@ -87,7 +87,7 @@ METoolkit is a set of development engine based on Unity 3D Platform.  Depending 
 
 1. MEHoloSDK: SDK connected to ME-HoloServer, please refer to the relevant documents.
 2. ARModule: various function modules base on AR, including:
-    + MultiInput: comprehensive input module integrating input ways, such as keyboard, mouse, touch screen and spatial gesture.
+    + MultiInput: comprehensive input module integrating input ways, such as a keyboard, mouse, touch screen and spatial gesture.
     + Speech: speech input module (only Hololens is valid at present).
     + Cursor: AR/VR cursor.
     + BlockMenu: block menu module used for making various menus, especially suitable for AR/VR environment.
