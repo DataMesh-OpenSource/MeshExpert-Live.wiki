@@ -106,4 +106,4 @@ Moreover, you can interact with virtual planets with simple gestures: rotate pla
 <img src="https://cloud.githubusercontent.com/assets/7636848/26614771/cb5d520c-45f4-11e7-8478-7ef281a6c459.png" width="500">
 </p>
 
-> NOTE: ME-Live! makes it easy to install, manage, start and stop apps on HoloLens. For detailed instructions, please refer to App Management in User Guide.
+> NOTE: ME-Live! makes it easy to install, manage, start and stop apps on HoloLens. For detailed instructions, please refer to [App Management](../User-Guide#app-management) in User Guide.
