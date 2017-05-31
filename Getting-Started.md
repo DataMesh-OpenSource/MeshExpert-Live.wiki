@@ -85,3 +85,25 @@ Upon finished, you will see your license information in the "License" tab as dem
 </p>
 
 ## Experience Mixed-Reality
+
+Now everything is ready, you can begin enjoy the amazing mixed-reality shows with ME-Live!
+
+Start the built-in app **Solar System Explorer**, and you shall see the whole solar system in front of your naked eyes, which is so vividly that you can almost touch it with your fingers.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26614742/a792497c-45f4-11e7-8bd9-4af3c1ccd608.png" width="500">
+</p>
+
+Use your finger to tap a planet to zoom in, and you can observe it with great details.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26614752/b9677dfc-45f4-11e7-97fa-48bee1a574ec.png" width="500">
+</p>
+
+Moreover, you can interact with virtual planets with simple gestures: rotate planets with horizontal drag and room planets in and out with vertical drag.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26614771/cb5d520c-45f4-11e7-8478-7ef281a6c459.png" width="500">
+</p>
+
+> NOTE: ME-Live! makes it easy to install, manage, start and stop apps on HoloLens. For detailed instructions, please refer to App Management in User Guide.
