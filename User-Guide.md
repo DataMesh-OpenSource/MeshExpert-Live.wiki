@@ -218,7 +218,7 @@ Click Delete to remove apps.
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26627450/1d5bc4c0-462d-11e7-9465-2833590a4673.png" width="500"><p align="center">
 
-### Install and Uninstall
+### Install and uninstall
 Click More to start, stop, restart, install, uninstall, upgrade sand change configuration.
 * Start
 <p align="center">
@@ -233,6 +233,18 @@ Click More to start, stop, restart, install, uninstall, upgrade sand change conf
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26627658/c74de0f8-462d-11e7-8374-15d7f9c778d5.png" width="500"><p align="center">
+
+* Install
+
+When users choose app programs to be installed, the system will change parameters of configuration documents in installation packages after installation, such as Rout\ LocalAppData \ ChengDu_1.2.1.0_x86__pzq3xp76mxafg \ LocalState\ config.ini. Namely field values of Server_Url, Share_Anchor_Url are Ip numbers of the current Server.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627737/05251cac-462e-11e7-946d-a464e8f59816.png" width="500"><p align="center">
+
+* Uninstall
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26627737/05251cac-462e-11e7-946d-a464e8f59816.png" width="500"><p align="center">
 
 ## Uninstall
 Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
