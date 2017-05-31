@@ -18,6 +18,18 @@ Through an integrated entrypoint provided by METoolkit, users are able to import
 <img src="https://cloud.githubusercontent.com/assets/7636848/26624496/a1a00f34-4623-11e7-865c-c36f8eb30768.png" height="200">
 </p>
 
+### Choose Modules
+
+1. After MEHolo being created, click MEHoloEntrance object again to see the Inspector Panel, and you will see the contents have been updated.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26625025/7330e036-4625-11e7-8024-9fa691d44e9a.png" height="130">
+</p>
+
+2. Here you can choose what modules to use, and uncheck those you don't need.
+3. **NOTE:** there are module dependencies such that the use of some modules demands some other modules to be present. For instance, when Live module is checked, Anchor and Input modules will be checked automatically and can not be unchecked.
+4. As for the detailed usage of these modules, please refer to their corresponding instructions later in this section.
+
 ## WorldAnchor Controller Module
 
 ## Multi-Input Manager Module
