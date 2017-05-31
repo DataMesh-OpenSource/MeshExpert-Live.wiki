@@ -16,11 +16,11 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 
 ## Development Environment
 
-> It’s recommended to install a single ME Live! development environment module and the basic requirements for software and hardware  in development environment are as follows:
+It’s recommended to install a single ME Live! development environment module and the basic requirements for software and hardware  in development environment are as follows:
 
 ### Hardware Requirement
 
-> For the convenience of adjusting MR apps in development, developer version must be installed the following hardware:
+For the convenience of adjusting MR apps in development, developer version must be installed the following hardware:
 
 | Device | Quantity | Purpose | Remark |
 |:---:|:---:|:---:|:---:|
@@ -31,7 +31,7 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 | IPhone/IPad | Optional | Adjust and release IOS VR apps | Optional |
 | Android | Optional | Adjust and release Android apps | Optional |
 
-> Except MeshExpert system suite, Live Workstation can directly serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic requirements for hardware are as follows:
+Except MeshExpert system suite, Live Workstation can directly serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic requirements for hardware are as follows:
 
 | Item | Requirements |
 |:---:|:---|
@@ -39,17 +39,17 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 | Memory | >= 8GB |
 | Hard disk space | >= 100GB; SSD recommended |
 
-> As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](TODO)
+As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](TODO)
 
-> Developers can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
+Developers can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
 
 ### Software Requirement
 
-> ME Live! Development environment can be directly synthesized on Live Workstation host so as to adjust ME Live! apps when using MeshExpert suite.
+ME-Live! Development environment can be directly synthesized on Live Workstation host so as to adjust ME Live! apps when using MeshExpert suite.
 
 #### Supported operating systems
 
-> Based on 64-digit Windows 10, ME Live! is not in support of Home Edition version. The requirements for Windows 10 that you can choose are as follows:
+Based on 64-digit Windows 10, ME-Live! is not in support of Home Edition version. The requirements for Windows 10 that you can choose are as follows:
 
 | Operating system | Version |
 |:---:|:---:|
@@ -59,29 +59,29 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 
 #### Unity
 
-> Please use Unity 5.5 or later to develop your apps. It’s recommended to use Unity 5.5.1. Please visit Unity Web to download all kinds of it. As for Unity installation and usage, please refer to the corresponding versions in Unity Documentation. (mark to edit)
+Please use Unity 5.5 or later to develop your apps. It’s recommended to use Unity 5.5.1. Please visit Unity Web to download all kinds of it. As for Unity installation and usage, please refer to the corresponding versions in Unity Documentation. (mark to edit)
 
 #### Visual Studio 2015 V3
 
-> Use Visual Studio in ME Live! to conduct app development, test, compiling and packaging. If we need to use Visual Studio 2015 Community V3 over, please refer to the requirements of Software Developer Center to download the corresponding app software.
+Use Visual Studio in ME Live! to conduct app development, test, compiling and packaging. If we need to use Visual Studio 2015 Community V3 over, please refer to the requirements of Software Developer Center to download the corresponding app software.
 
-> `Remark: it’s required to ensure the latest Windows 10 SDK chosen in Visual Studio 2015 V3 installation. If we cannot directly use Hololens to make an adjustment, we can install Hololens Emulator.`
+`Remark: it’s required to ensure the latest Windows 10 SDK chosen in Visual Studio 2015 V3 installation. If we cannot directly use Hololens to make an adjustment, we can install Hololens Emulator.`
 
 #### METoolkit
 
-> METoolkit is a set of Unity plug-in. It combines MeshExpert API and multiple applied function modules. Based on MeshExpert, Hololens apps can be developed easily through METoolkit.
+METoolkit is a set of Unity plug-in. It combines MeshExpert API and multiple applied function modules. Based on MeshExpert, Hololens apps can be developed easily through METoolkit.
 
-> MeshExpert system suite includes METoolkit package and we can use it as long as we guide it into Unity project.
+MeshExpert system suite includes METoolkit package and we can use it as long as we guide it into Unity project.
 
 ## App Development with METoolkit
 
 ### METoolkit Overview
 
-> METoolkit is an ME-DataMix (MeshExpert: DataMix MR Data Integration Platform) client development toolkit and it provides a series of function modules and SDK. Developers find it easy to develop AR apps based on Hololens and integrate them to ME-HoloServer.
+METoolkit is an ME-DataMix (MeshExpert: DataMix MR Data Integration Platform) client development toolkit and it provides a series of function modules and SDK. Developers find it easy to develop AR apps based on Hololens and integrate them to ME-HoloServer.
 
-> METoolkit is a set of development engine based on Unity 3D Platform.  Depending on Unity3D, it is capable of crossing platforms as it is able to run on different platforms such as HoloLens, Surface, iOS, Android, and PC, to meet the needs of developers as much as possible.
+METoolkit is a set of development engine based on Unity 3D Platform.  Depending on Unity3D, it is capable of crossing platforms as it is able to run on different platforms such as HoloLens, Surface, iOS, Android, and PC, to meet the needs of developers as much as possible.
 
-> `Remark: functions of some platforms, such as WorldAnchors, gestural input, may be invalid on other platforms. Please read the document for each function module carefully.`
+`Remark: functions of some platforms, such as WorldAnchors, gestural input, may be invalid on other platforms. Please read the document for each function module carefully.`
 
 ### METoolkit Features (original: METollkit function list)
 
@@ -271,7 +271,7 @@ public class GettingStartedSample : MonoBehaviour, IMessageHandler
 }
 ```
 
-> `Remark: As for IP address marked in red in codes, please change it to IP address of MeshExpert Host.`
+`Remark: As for IP address marked in red in codes, please change it to IP address of MeshExpert Host.`
 
 #### Object Property Setting
 
