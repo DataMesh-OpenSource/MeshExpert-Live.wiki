@@ -1,16 +1,20 @@
-this is the User Guide.
+This is the User Guide.
 
 ## Overview
-Me Live! Includes a complete set of hardware, software supported and apps. The guide will firstly give description of specification of hardware device and its installation method; then it will introduce method of operating the system, including license installation and management, management of HoloLens device and app installation and management; lastly it will show demo apps inherently installed in the system.
+ME-Live! includes a complete set of hardware, support software and apps. The guide will firstly give description of specification of hardware device and its installation method; then it will introduce method of operating the system, including license installation and management, management of HoloLens device and app installation and management; lastly it will show demo apps inherently installed in the system.
 ## System Structure
 Live! is composed of two parts:
   * <b>Live Rig</b>: a set of movable video device with a function of getting  video and location information of the real world.
   * <b>Live WorkStation</b>: a graphic work station with high performance used for carrying out holographic program and synthesizing holographic video in real time.
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/17921380/26621136/3fbcbca0-4618-11e7-9647-6faa1fbf834f.png" height="500">
-<p align="center"><em>ME Live! System Structure </em></p>
+<img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" height="500">
+<p align="center"><em>ME-Live! System Structure</em></p>
 </p>
 ## How It Works
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" height="500">
+<p align="center"><em>ME-Live! Inner Workings</em></p>
+</p>
 ME Live! includes collaboration and live streaming. Multiple devices can deliver messages to each other in collaboration by HoloServer so as to achieve real-time synchronization of scenes on these devices;  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by Hololens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
 ## RIG Installation
 ### Function
@@ -21,15 +25,67 @@ Live! Rig is composed of the following components:
 * HoloLens
 * Tripod
 * Accessories for fixing
-Remark: Hololens is responsible for providing site position information.  If other devices which can provide position information are wanted, Hololens can be replaced. If real-time synchronization of site position information (such as fixing the camera stand) is not required, Hololens can be removed.
+Remark: HoloLens is responsible for providing site position information.  If other devices which can provide position information are wanted, HoloLens can be replaced. If real-time synchronization of site position information (such as fixing the camera stand) is not required, HoloLens can be removed.
+### Assembly
+Assembly is aimed to fixing the complete set of device firmly so as to reduce unstable factors, such as shake, when using it.
+Ways of assembly and connection will be different as requirements for site and devices chosen are different. If devices not recommended are chosen, please adjust the way of connection by yourselves.
+### Installation of Relevant Rig Software
+A kind of app is required to be installed on HoloLens to send necessary messages to Workstation.
+This program is generally used as it can be a match for any Live! Workstation app developed by METoolkit.
+You can find the app from MeshExpert suite or download the corresponding version from Git. Website is: https://github.com/DataMesh-OpenSource/MeshExpert-Live
+
+You can install the app by using MeshExpert manager.
+Remark: please confirm whether the app version is a match for the version of METoolkit in use.
 ## Workstation Installation
-
+### Hardware Requirements
+To meet the need of 3D synthesis and recording of ME Live！, Workstation is required to be capable of certain calculations. Standard Workstation suite offered by DataMesh is preferred.
+If you need to assemble Workstation by yourselves, please refer to the following recommended hardware specifications.
+### Assembly Steps
+Workstation access steps are as follows:
+### Usage Guide for MeshExpert Installer
+Installation steps are as follows:
+1) Open MeshExpert Installer.exe and install according to guide.  If an old version has ever been installed, please unload it.
+2) Restart the system or open Start MeshExpert in DataMesh Catalog on Satrt Menu to restart service.
+After installation, DataMesh Catalog will be produced on Start Menu, including relevant operations on Re start and Stop service as well as some demo programs. Click Start Service of MeshExpert, wait for a while and open the browser, input localhost, then click Enter.  If there is a log-in page, you succeed to start service.
+Stop and Restart service can be achieved by respectively clicking Stop MeshExpert and Restart MeshExpert in DataMesh Catalog.
+If video compression is included in the program, GPU compression shall be in default use. If the machine does not have a video card or cannot use GPU for other reasons, we can conduct CPU video compression by changing configuration The method is:enter Installation Catalog and set C:\Program Files\MeshExpert by default, then enter HoloServer\hlstrans\configs,
+Open config.toml Document, find ‘use_gpu’ option and modify its number to be false. 
 ## License Management
-
+### Adding
+Visit http://localhost/admin and you will enter the interface of Adding License as follows. Choose your license document and upload it so as to activate function. If license is still unavailable, please contact service@datamesh.com.
+After adding, click License in the left column when the page turns, then you will see your License information as depicted in the following picture, and you can manage your License here, including update and deletion.
+### Managing
+You can manage your License on License interface, including its update, deletion and on-line subscription renewal.
+If your original License has been outdated or you have already bought a new License, you can update it through License Update.
+You can delete your current License through License Deletion.
 ## Device Management
-
+You can manage HoloLens, app release and installation, License functions and partial packaging of Windows Device Portal API through Management.
+### Adding
+Device management part provides operations of adding, deletion and management on HoloLens and other devices. Specific operations are as follows:
+On the condition that legal License is acquired and added, you shall visit http://<YOUR_SERVER_IP>/admin and you will see a page similar to the following one:
+Click Add device Button, you will see the following page:
+On the condition that your HoloLens and Server are in the same network segment (usually connected to the same Router) and can mutually send messages, you shall fill in IP address of your HoloLens and click Next Button. If it is your first time to add the device, you will see the following page and PIN code in HoloLens at the same time.
 ## App Management
 
 ## Uninstall
-
+Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
+Remark: Uninstall MeshExpert will result in removal of all data, including app data and License.  If these data are very important to you, please be sure to make a back-up.
 ## Built-in Apps
+### SolarSystemExplorer
+We have installed a built-in app as an example for your reference.  In the example, we have achieved the most fundamental sharing and scene synchronization of spatial anchors.
+We will introduce to you details about how to use this app in the following part:
+Open SolarSystemExplorer App, you will see the whole solar system in front of your eyes:
+Click a certain planet and you will be able to exclusively observe it:
+You can revolve and scale the whole scene at any time. As long as you click and carry out Horizon (revolving) and Squareness (scaling), the most fundamental interaction will be achieved.
+You can speak “Open Menu” to find the concealed menu so as to adjust and share World Anchor. The operation is divided into three parts “move WorldAnchor”, “upload WorldAnchor” and “downloads WorldAnchor.” which is to acquire and synchronize information from Server; “upload WorldAnchor” is to upload to Server with world anchors in the current HoloLens as criteria. “Move WorldAnchor” is to carry out upload to synchronize adjusted scenes to Server after adjusting the position of scenes at present.
+Steps of moving spatial anchors are as follows:
+1) Enter Anchor adjustment model by “Change Anchor” in the concealed menu. Then you will see the whole galaxy with an enclosed box outside and a blue crystalline is displayed on the benchmark position to demonstrate  position of the galaxy Anchor.
+2) Fix your eyes on enclosed box and Air Tap, The object’s enclosed box will turn color and glitter and three Square Buttons will be displayed above the core crystalline at the same time.
+3) Fix your eyes on “Gaze” Button and Air Tap, you will enter the eyesight movement model and the surrounding environmental net will be displayed in Hololens. The whole object will move as users move their eyes and stay in the environmental net position currently gazed at.
+i. If there is no environmental net in the currently-gazed position, then the object will float in the direction of eyes three meters away.
+ii. Air Tap again and you will exit the eyesight movement model. Then re-choose the status of the object.
+4) Gaze at “Move” Button in the left and Air Tap, you will enter the manual movement model and movement sign will be displayed on crystalline.
+iii. When using Hololens, please operate the object in a manner of clicking and moving together and adjust the position of the object in the direction of three axis.
+5) Gaze at Rotate”Button and Air Tap, you will enter the manual revolve model and the revolve sign will be displayed above the crystalline.
+iv. When using Hololens, please operate the object in a manner of clicking and moving together and revolve the object in the direction of three axis.
+After adjusting WorldAnchor, Air Tap at the blank area outside the enclosed box, you will exit the Anchor edit model and enclosed box and crystalline will disappear. At the same time, the position of the galaxy will be stored and the galaxy will return to the position if spatial recognition is commensurate after starting HoloLens.
