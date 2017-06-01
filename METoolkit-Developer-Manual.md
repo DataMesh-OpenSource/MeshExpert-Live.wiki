@@ -578,6 +578,23 @@ Cursor helps users to get accurate gazing positions, much like a mouse cursor. I
 
 ## BlockMenu Module
 
+### Functionalities
+
+BlockMenu provides a block-based main menu. Compared with other menu forms, it is more suitable for VR/AR applications as it can be gazed at easily.
+
+BlockMenu has the following main functionalities:
+
+1. Show four square buttons centered at the gaze point, which ensure the shortest moving distances at all four directions.
+
+2. Any menu button can be further expanded to sub-menus. Once the cursor moves over a button, it will automatically expand if it has sub-menus.
+
+3. Sub-menus would automatically fold if the cursor moves away from it, to avoid a flood of buttons.
+
+4. The main menu would also be automatically closed after a short period of time. Of course, manual close is also ok.
+
+5. Menu buttons can display pictures and texts.
+
+
 ## Collaboration Module
 
 ## Live Controller Module
