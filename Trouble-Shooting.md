@@ -1,5 +1,5 @@
 ## Project Environment
-* **Jam in starting program of Unity**
+* **Stuck in starting program of Unity**
 
 a) If it is Windows 10, please check whether you have opened “Developer Mode”. If it is not “Developer Mode”, and the project includes HoloLensInputModule, it will result in jam when starting it in Editor Environment.
 * **The position of the object in HoloLens and the preliminarily set one are not commensurate after starting.**
@@ -11,7 +11,7 @@ b) Check whether the main camera is position to be (0,0,0). If its initial posit
 a) Check whether Scene that has been chosen when releasing is right.
 * **What if compiling of app is displayed as wrong when it is released to HoloLens but right in Unity?**
 
-b) It is usually because of code or bank to be used are not in commensurate with the requirements of UWP Project. For instance, if using class or method not supported by UWP, please remove contents not supported and then repeat compiling.
+b) It is usually caused by using classes or methods which is not supported by UWP. Please remove these kind of things and then recompile it.
 * **App debugging fails when installing it from VisualStudio to HoloLens.**
 
 c) Check builds parameter of VisualStudio. Platform must be x86 and Target Device
