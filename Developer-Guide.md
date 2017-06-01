@@ -113,7 +113,7 @@ METoolkit is also a development engine based on Unity 3D Platform. Relying on po
 3. Open `Edit` -> `Project Setting` -> `Quality Panel`, subsequently choose all Levels and close `V Sync Count` of each level.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/4099195/26622678/c8717432-461d-11e7-81a0-1d61b2f61c51.png" width="500">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26622678/c8717432-461d-11e7-81a0-1d61b2f61c51.png" width="335">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26622679/cbbffb2c-461d-11e7-92cb-e9d145c5ed43.png" 
 width="500">
 <p align="center"><em>General Setting</em></p>
