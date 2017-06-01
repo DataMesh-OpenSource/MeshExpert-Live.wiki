@@ -5,7 +5,7 @@ Through an integrated entrypoint provided by METoolkit, users are able to import
 ### Preparing for Use
 
 1. Import METoolkit to Unity Project.
-2. Go to folder **"DataMesh/ARModule/Entrence/"** and drag MEHoloEntrance bundle into Unity scenes.
+2. Go to folder **"DataMesh/ARModule/Entrance/"** and drag MEHoloEntrance bundle into Unity scenes.
 3. Choose MEHoloEntrance in the scene and click **"Create All MEHolo Module"** button on Inspector Panel.
 
 <p align="center">
@@ -168,6 +168,38 @@ public class SceneAnchorSample : MonoBehaviour
     }
 }
 ```
+
+Now you can build and install the app to HoloLens to see the results.
+
+### Editing Anchor
+
+1. After starting the app in HoloLens, you shall see three objects in front of you.
+2. Air Tap at any place to enter the Anchor adjustment mode. Now every anchor you created would show up with bounds with a blue crystalline at the base position indicating the position of the Anchor.
+
+
+3. Gaze at the bounds box of an object, and then Air Tap it. The box would change color and glitter indicating a selection of the object. Upon selection, three square buttons would show up above the crystalline.
+
+ 
+4. Fix your eyes with the cursor on the middle "Gaze" Button and Air Tap. You will enter the "Eye Move Mode" where the spatial grid would appear. In this mode, the object would move alone with the focal point (the cursor) and when stops it would land on the spatial grid.
+
+> Note: if there is no spatial grid covering the focal point, the object would float at 3 meters away from the currently gazed position. To exit the "Eye Move Mode", do another Air Tap.
+
+5. When the choose buttons appear, gaze at the left "Move" Button and Air Tap, then you will enter the "Manual Move Mode" and three moving axes would show up under the crystalline.
+  * when using HoloLens, you can "Tap your finger down and Drag" to move the object in the space.
+  * When used on a computer, a keyboard hint would show up alone with the axes (as demonstrated in the following picture). Following the hint, you can move the object around using the "UIOJKL" keys on your keyboard.
+
+6. Gaze at “Rotate”Button and Air Tap, you will enter the manual revolve model and the revolve sign will be displayed above the crystalline.
+
+v.	When using Hololens, please operate the object in a manner of clicking and moving together and revolve the object in the direction of three axis.
+vi 	hen used on computers, hint texts will be displayed below the crystalline (as demonstrated in the following picture), to give a hint to users that they can operate the object by “IJKLUO” six Keys in the keyboard.
+
+
+ 
+
+7)	When an object is chosen, gaze at other Anchor Objects and Air Tap, you can switch the currently-chosen object.
+8)	When an object is chosen, Air Tap at the blank area outside other objects, you can cancel the chosen object.
+9)	When no object is chosen, Air Tap at the blank area outside all objects you will exit the Anchor edit model and enclosed box and crystalline will disappear. At the same time, the position of the galaxy will be stored and the galaxy will return to the position if spatial recognition is commensurate after starting HoloLens.
+
 
 ## Multi-Input Manager Module
 
