@@ -86,6 +86,14 @@ Next, let us create our first demo app following the procedures below.
 <img src="https://cloud.githubusercontent.com/assets/7636848/26660808/039b6628-46ad-11e7-926d-03080e78ebd7.png" width="250">
 </p>
 
+### Prameters
+
+In the Hierachy View, find **MEHolo/AnchorManager** object and choose it, and you will see the following panel in the Inspector View. Leave the parameters as defaults, later in this section you will get to know their meanings and then adjust them accordingly.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26660962/f8ae44e6-46ad-11e7-8a20-782b4fc42eb2.png" width="500">
+</p>
+
 ## Multi-Input Manager Module
 
 ## Speech Manager Module
