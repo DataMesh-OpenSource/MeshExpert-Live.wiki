@@ -329,6 +329,110 @@ private IEnumerator WaitForInit()
 
 ## Multi-Input Manager Module
 
+### Functionalities
+
+MultiInputManager provides the following functions:
+
+* Manage input events on multiple platforms
+* Provide a unified callback interface for basic input events on multiple platforms, for instance, gestures on HoloLens and keyboard and mouse operations on PC.
+* Set callback methods for **Navigation** gesture and **Manipulation** gesture respectively on HoloLens and switch they if necessary.
+
+Please refer to the following procedure to create a demo app
+
+### Prepare Your Project
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+2. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
+3. Confirm to check **Input** module in HoloEntrance.
+4. Create a **Cube** object and place it in a position where the camera can capture.
+
+### Bind the Callback
+
+Now we test the the binding of callback function, using Click and Navigation as an example.
+
+1. Create an object in Hierarchy view named "**App**"
+
+2. Add a new module named "**InputSample**" to the "**App**" object, and save.
+
+3. Open the "**InputSample**" module to add the following codes:
+
+```C#
+using System.Collections;
+using UnityEngine;
+using DataMesh.AR;
+using DataMesh.AR.Anchor;
+using DataMesh.AR.Interactive;
+public class InputSample : MonoBehaviour
+{
+    public Transform targetObject;
+    private MultiInputManager inputManager;
+    void Start()
+    {
+        inputManager = MultiInputManager.Instance;
+        StartCoroutine(WaitForInit());
+    }
+    private IEnumerator WaitForInit()
+    {
+        MEHoloEntrance entrance = MEHoloEntrance.Instance;
+        while (!entrance.HasInit)
+        {
+            yield return null;
+        }
+        // Todo: Begin your logic
+        BindinputManager(true);
+    }
+    private void OnNavigationEnd(Vector3 delta)
+    {
+        Debug.Log("Navigation End");
+    }
+    private void OnNavigationStart(Vector3 delta)
+    {
+        Debug.Log("Navigation Start");
+    }
+    private void OnNavigationUpdate(Vector3 delta)
+    {
+        Debug.Log("Navigation Update");
+        targetObject.Rotate(new Vector3(0, 1, 0), -delta.x);
+    }
+    void OnTapped(int tapCount)
+    {
+        Debug.Log("Tapped Event");
+        targetObject.GetComponent<MeshRenderer>().material.color = new Color(1, 0, 0);
+    }      
+    public void BindinputManager(bool bind)
+    {
+        inputManager.ChangeToNavigationRecognizer();
+        if (!bind)
+        {
+            Debug.Log("unbind gesture");
+            inputManager.cbTap -= OnTapped;
+            inputManager.cbNavigationStart -= OnNavigationStart;
+            inputManager.cbNavigationUpdate -= OnNavigationUpdate;
+            inputManager.cbNavigationEnd -= OnNavigationEnd;
+            return;
+        }
+        else
+        {
+            Debug.Log("bind gesture");
+            inputManager.cbTap += OnTapped;
+            inputManager.cbNavigationStart += OnNavigationStart;
+            inputManager.cbNavigationUpdate += OnNavigationUpdate;
+            inputManager.cbNavigationEnd += OnNavigationEnd;
+        }
+    }
+}
+```
+
+4. Drag the "**Cube**" in the scene to the "**targetObject Column**" of "**InputSample**" of "**App**" in the Hierarchy View.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26666376/2005d95e-46d2-11e7-85f3-9dfce47fe2b2.png" width="320">
+</p>
+
+5. Release the Project to HoloLens or start it directly in Unity.
+
+> Note: If you run the app in Unity on PC, the **Alt+J/K/L/I/U/O** keys on PC would be mapped to the Navigation gesture on HoloLens. And if you have bound the **Manipulation** gesture, the corresponding keys on PC would be **Shift+J/K/L/I/U/O**.
+
 ## Speech Manager Module
 
 ## Cursor Module
