@@ -12,9 +12,41 @@ a) Check whether Scene that has been chosen when releasing is right.
 * **What if compiling of app is displayed as wrong when it is released to HoloLens but right in Unity?**
 
 b) It is usually because of code or bank to be used are not in commensurate with the requirements of UWP Project. For instance, if using class or method not supported by UWP, please remove contents not supported and then repeat compiling.
+* **App debugging fails when installing it from VisualStudio to HoloLens.**
 
+c) Check builds parameter of VisualStudio. Platform must be x86 and Target Device
 
+d) Check whether HoloLens is closed or in the sleep state. If yes, please open or wake it.
 
+e) Try to delete App in holoLens
 
+f) Repeat trying to start. If there is still any problem, try to delete VisualStudio Project and release it again from Unity.
+** Anchor Module
+* **When starting SceneAnchorController, you will see double groups of ghosting on frame and crystalline.**
+
+a) Check whether MEHolo/AnchorManager/AnchorCamera Object in the scene is active. The main camera, which is required for following other cameras, must be kept active when starting it. It can not be covered, otherwise the position of other cameras will never be synchronized to the position of the main camera.
+
+* **Fail to upload Anchor**
+
+b) Check whether IP setting of Share Anchor Serve is right.
+
+c) If space information is too big, it will result in failure of uploading. Please remove space information in HoloLens and scan it again to repeat uploading.
+
+* **Anchor position is not right after you succeed to downloading it.**
+
+d)It usually because of downloaded space information and space information currently recognized by HoloLens are not commensurate. So WorldAnchor cannot be located (if downloading Anchor on Live, no special hint will appear in such a state). Please try to move HoloLens in all directions. When space information is recognized to be commensurate, Anchor object will return to the right position.
+
+##Input Module
+* **Gaze to click the object but Air Tap fails.**
+
+a)Confirm MultiInputManager has been started.
+
+b) Check whether layer setting in MultiInputManager covers layer used for clicking the object.
+
+c) If callback method of MultiInputManage is used, check the corresponding callback function is right or not. Confirm all positions use “+=” to add callback, instead of using “=” to cover callback.
+
+d) If operational method of response function of clicking object is used, please check whether Collider used for clicking objects and modules with response function are on the same object.
+
+e) Test in Unity. Open “Simulate Gaze” on InputManager module. Then adjust the camera, fix the sight on the target object and click Enter to simulate Air Tap
 
 
