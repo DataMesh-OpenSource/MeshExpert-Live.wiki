@@ -21,7 +21,7 @@ ME-Live! includes collaboration and live streaming. Multiple devices can deliver
 ### Function
 Rig is used for getting the real-life pictures and some location information and delivering this information to Workstation to carry out real-time synthesis.
 ### Composition
-Live! Rig is composed of the following components:
+ME-Live! Rig is composed of the following components:
 * Digital camera/vidicon
 * HoloLens
 * Tripod
@@ -52,7 +52,7 @@ The assembly process of RIG suite is demonstrated in Picture 3 and steps are as 
 
 ### Installation of Relevant Rig Software
 A kind of app is required to be installed on HoloLens to send necessary messages to Workstation.
-This program is generally used as it can be a match for any Live! Workstation app developed by METoolkit.
+This program is generally used as it can be a match for any ME-Live! Workstation app developed by METoolkit.
 You can find the app from MeshExpert suite or download the corresponding version from Git. Website is: https://github.com/DataMesh-OpenSource/MeshExpert-Live
 
 You can install the app by using MeshExpert manager.
