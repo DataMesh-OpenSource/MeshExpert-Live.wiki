@@ -1246,7 +1246,7 @@ Name it **config.ini** and put it in "**StreamingAssets**" folder.
     }
 ```
 
-## MEHoloSDK Documentation
+## MEHoloSDK Docs
 
 ### Overview
 
