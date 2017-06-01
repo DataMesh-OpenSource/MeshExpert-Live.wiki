@@ -118,6 +118,56 @@ In the Hierachy View, find **MEHolo/AnchorManager** object and choose it, and yo
 
 4. Now the Anchor of one object is set, please set the Anchors of the other two objects yourself with the same procedures.
 
+### Write a Test Demo
+
+1. Create an object of name "**App**" in Hierarchy view.
+2. Add a new module with name "**SceneAnchorSample**" and save.
+3. Open the "**SceneAnchorSample**" module to add the following codes:
+
+```C#
+using System.Collections;
+using UnityEngine;
+using DataMesh.AR;
+using DataMesh.AR.Anchor;
+using DataMesh.AR.Interactive;
+
+public class SceneAnchorSample : MonoBehaviour
+{
+    private MultiInputManager inputManager;
+
+    void Start ()
+    {
+        StartCoroutine(WaitForInit());
+    }
+
+    private IEnumerator WaitForInit()
+    {
+        MEHoloEntrance entrance = MEHoloEntrance.Instance;
+        while (!entrance.HasInit)
+        {
+            yield return null;
+        }
+
+        // Todo: Begin your logic
+        inputManager = MultiInputManager.Instance;
+        inputManager.cbTap += OnTap;
+    }
+	
+    private void OnTap(int count)
+    {
+        inputManager.cbTap -= OnTap;
+
+        SceneAnchorController.Instance.cbAnchorControlFinish = ModifyAnchorFinish;
+        SceneAnchorController.Instance.TurnOn();
+    }
+
+    private void ModifyAnchorFinish()
+    {
+        SceneAnchorController.Instance.TurnOff();
+        inputManager.cbTap += OnTap;
+    }
+}
+```
 
 ## Multi-Input Manager Module
 
