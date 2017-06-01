@@ -63,6 +63,26 @@ public class MainApp : MonoBehaviour
 
 ## WorldAnchor Controller Module
 
+### Functionalities
+
+SceneAnchorController provides the following functions:
+* Manage the spatial scenes scanned by HoloLens.
+* Manage the spatial anchor, WorldAnchor, including creation, modification, deletion, storage, etc.
+* Include a set of user interfaces to operate spatial anchors where users can adjust the position and angle of each Anchor by gesture.
+* Anchor upload and download (through the workstation).
+
+> Note that HoloLens can use the raw WorldAnchors and other devices need to simulate the anchor.
+
+Next, let us create our first demo app following the procedures below.
+
+### Prepare Your Project
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+2. Create three objects: Cube, Sphere, Cylinder, and place them in a position where the camera can capture.
+3. Set up METoolkit modules (refer to the ME-HoloEntrance instructions in the previous section).
+4. Confirm to check Anchor, Input and Cursor Modules in HoloEntrance.
+
+
 ## Multi-Input Manager Module
 
 ## Speech Manager Module
