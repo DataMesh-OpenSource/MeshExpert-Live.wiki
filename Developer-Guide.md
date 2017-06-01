@@ -94,10 +94,10 @@ METoolkit is also a development engine based on Unity 3D Platform. Relying on po
     + Anchor：Space location module can be used to set up one or more spatial anchors and sharing its location using ME-HoloServer (HoloLens only).
     + Capture&Share: Take a picture or make a video and share through ME-HoloServer (HoloLens only).
     + Collaboration: Collaboration module uses ME-HoloServer for sending/receiving messages. It calls for developers to conduct second development in a way of room. (modify this sentence)
-    + Live!: the module in support of ME-Live!. It includes a complete set of panel controlling ME-Live! and function so that it’s easy to change other AR apps to Live!
-    + Utility: offer a series of applied functions.
+    + Live!: the module in support of ME-Live!. It includes a complete set of panel controlling ME-Live! and function so that it’s easy to change other AR apps to Live! (modify this sentence)
+    + Utility: Provides a series of utilities.
 
-### Toolkit Structure
+### METoolkit Structure
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26622530/4e16db64-461d-11e7-8203-f25b5b631179.png" width="500">
@@ -110,7 +110,7 @@ METoolkit is also a development engine based on Unity 3D Platform. Relying on po
 
 1. Camera is set as Solid Color with its color 0,0,0
 2. Camera position is set to be 0,0,0
-3. Open Edit->Perject Setting->Quality Panel, subsequently choose all Levels and close "V Sync Count" in at each level.
+3. Open `Edit` -> `Project Setting` -> `Quality Panel`, subsequently choose all Levels and close `V Sync Count` of each level.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26622678/c8717432-461d-11e7-81a0-1d61b2f61c51.png" width="500">
