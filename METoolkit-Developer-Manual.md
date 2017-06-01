@@ -965,7 +965,7 @@ namespace DataMesh.AR.Samples.Collaboration
 
 ### Overview
 
-The aim of MEHolo SDK is to provide methods and APIs that developers can use to build their own application. In addition, based on Xamarin's cross-platform solution, MEHolo SDK can be integrated with the different platforms such as iOS, Android, UWP  and .Net Framework.
+The aim of MEHolo SDK is to provide methods and APIs that developers can use to build their own application. In addition, based on Xamarin's cross-platform solution, MEHolo SDK can be integrated with the different platforms such as iOS, Android, UWP and .Net Framework.
 
 ### Basic Usage
 
@@ -986,8 +986,9 @@ The aim of MEHolo SDK is to provide methods and APIs that developers can use to 
 
 #### Picture Uploading
 
-Applications can use the upload image feature in the MEHolo SDK to upload images to HoloCloud-Share. MEHolo SDK provides two ways of uploading pictures: the image can be uploaded by its contents or by the given path. 
-1. By file path
+This method is used to upload images to HoloCloud-Share.
+
+1. By using the given file path
 
 ```c#
 //UWP
@@ -1020,7 +1021,7 @@ var resultUWP = await api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB52
 var resultUnity = api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
 ```
 
-2. By contents
+2. Upload directly
 
 ```c#
 //UWP
