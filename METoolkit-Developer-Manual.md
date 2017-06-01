@@ -94,6 +94,31 @@ In the Hierachy View, find **MEHolo/AnchorManager** object and choose it, and yo
 <img src="https://cloud.githubusercontent.com/assets/7636848/26660962/f8ae44e6-46ad-11e7-8a20-782b4fc42eb2.png" width="500">
 </p>
 
+### Setting up Anchor
+
+1. Choose an Anchor Object (such as Cube) you want to add, and then add "**AnchorDefinition**" in the Inspector Panel.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26661436/4855bf40-46b0-11e7-8b58-ab70794a3307.png" width="250">
+</p>
+
+2. Enter a name for the Anchor.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26661439/4abcac26-46b0-11e7-89a4-c9edbd670cb5.png" width="320">
+</p>
+
+3. Choose the object in the scene and you will see a blue **bounds** which indicates the Anchor scope. By dragging the ball handles, you can change the size of the bounds.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26661440/4beae40a-46b0-11e7-90c8-e0cbb1e0f52e.png" width="320">
+</p>
+
+> Note: the size of the bounds is only used for showing the Anchor when it is moved. It has no practical significance and can be set according to your preferences.
+
+4. Now the Anchor of one object is set, please set the Anchors of the other two objects yourself with the same procedures.
+
+
 ## Multi-Input Manager Module
 
 ## Speech Manager Module
