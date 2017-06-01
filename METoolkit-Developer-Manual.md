@@ -1195,6 +1195,56 @@ namespace DataMesh.AR.Samples.SpectatorView
 
 ## Configuration Files
 
+### Functionalities
+
+The use of configuration file adds dynamical aspects to the apps. We recommend you to use a configuration file to control the volatile properties in your apps.
+
+> Note: You need to place your config file in "**StreamingAssets**" folder so that when the app starts at its first time the config file would be automatically copied to "**PersistentDataPath**" directory and later on the app would load the configs from the "**PersistentDataPath**".
+
+### Use Configuration File
+
+Below is an example config file.
+
+```
+###############################################
+# config for app
+###############################################
+
+#### Colaberation Server Config ####
+Server_Url = 192.168.1.48
+Server_Port = 8823
+
+#### Storage Config
+License = 3ACE54EFC4B267908AB5210EDFB16A3F
+
+#### HologramCapture Config
+ Out_Put_Path = C:\\HologramCapture\\HoloReady\\
+```
+Name it **config.ini** and put it in "**StreamingAssets**" folder.
+
+### Use AppConfig
+
+1. Check whether there is a "**config.ini**" file in local "**StreamingAssets**" directory. If not, create it from the example above.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26676698/73aaa76e-46fb-11e7-8d4b-f4ce31389a03.png" width="500">
+</p>
+
+2. To get the configured data, call the **GetConfig(string)** method of AppConfig in your scripts.
+
+```C#
+    void Start () {
+        string AppID =  AppConfig.Instance.GetConfig("Server_Url");
+    }
+```
+
+3. There is an overloaded method **GetConfig(string, string)**. The first parameter is the key of configurations, and the second parameter is the default value to return if the method is unable to locate the config value by the given key.
+
+```C#
+    void Start () {
+        string AppID =  AppConfig.Instance.GetConfig("Server_Url"，"127.0.0.1");
+    }
+```
 
 ## MEHoloSDK Documentation
 
