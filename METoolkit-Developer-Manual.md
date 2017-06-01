@@ -759,8 +759,8 @@ CollaborationManager provides the following functions:
 1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
 2. Create a Scene, and save it as "**CollaborationSample**".
 3. Create a **Cube** object, and place it in a position where the camera can capture.
-3. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
-4. Confirm to check Collaboration Module in HoloEntrance.
+4. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
+5. Confirm to check Collaboration Module in HoloEntrance.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/7636848/26671865/9f2de05c-46e9-11e7-9a90-0ada5fc492ae.png" width="250">
