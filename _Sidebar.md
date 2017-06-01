@@ -43,6 +43,11 @@
   - [Live Controller Module][Live-Controller-Module]
   - [Configuration Files][Configuration-Files]
 * [Trouble Shooting][trouble_shooting]
+  - [Project Environment][project_enviroment]
+  - [Unity App Release][unity_app_release]
+  - [Input Module][input_module]
+  - [Collaboration Module][collaboration_module]
+  - [Live Module][live_module]
 
 [home]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki
 [getting_started]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started
@@ -84,3 +89,8 @@
 [Configuration-Files]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#configuration-files
 
 [trouble_shooting]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting
+[project_enviroment]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#project-environment
+[unity_app_release]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#unity-app-release
+[input_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#input-module
+[collaboration_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#collaboration-module
+[live_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#live-module
