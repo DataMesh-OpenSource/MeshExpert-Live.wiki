@@ -180,26 +180,21 @@ Now you can build and install the app to HoloLens to see the results.
 3. Gaze at the bounds box of an object, and then Air Tap it. The box would change color and glitter indicating a selection of the object. Upon selection, three square buttons would show up above the crystalline.
 
  
-4. Fix your eyes with the cursor on the middle "Gaze" Button and Air Tap. You will enter the "Eye Move Mode" where the spatial grid would appear. In this mode, the object would move alone with the focal point (the cursor) and when stops it would land on the spatial grid.
+4. Fix your eyes with the cursor on the middle "**Gaze**" Button and Air Tap. You will enter the "**Eye Move Mode**" where the spatial grid would appear. In this mode, the object would move alone with the focal point (the cursor) and when stops it would land on the spatial grid.
 
-> Note: if there is no spatial grid covering the focal point, the object would float at 3 meters away from the currently gazed position. To exit the "Eye Move Mode", do another Air Tap.
+> Note: if there is no spatial grid covering the focal point, the object would float at 3 meters away from the currently gazed position. To exit the "**Eye Move Mod**e", do another Air Tap.
 
-5. When the choose buttons appear, gaze at the left "Move" Button and Air Tap, then you will enter the "Manual Move Mode" and three moving axes would show up under the crystalline.
-  * when using HoloLens, you can "Tap your finger down and Drag" to move the object in the space.
-  * When used on a computer, a keyboard hint would show up alone with the axes (as demonstrated in the following picture). Following the hint, you can move the object around using the "UIOJKL" keys on your keyboard.
+5. When the choose buttons appear, gaze at the left "**Move**" Button and Air Tap, then you will enter the "**Manual Move Mode**" and three moving axes would show up under the crystalline.
+  * when using HoloLens, you can "Tap your finger down and Move" to move the object in the space.
+  * when used on a computer, a keyboard hint would show up alone with the axes (as demonstrated in the following picture). Following the hint, you can move the object around using the "**UIOJKL**" keys on your keyboard.
 
-6. Gaze at “Rotate”Button and Air Tap, you will enter the manual revolve model and the revolve sign will be displayed above the crystalline.
+6. When gaze at the right "**Rotate**" Button and Air Tap, you will enter the "**Manual Rotate Mode**" where the a rotating sign would surround the the crystalline.
+  * when using HoloLens, you can **"Tap your finger down and Move"** to rotate the object in the space.
+  * when used on a computer, you can follow the hint to use the "**UIOJKL**" keys to help you rotate the object.
 
-v.	When using Hololens, please operate the object in a manner of clicking and moving together and revolve the object in the direction of three axis.
-vi 	hen used on computers, hint texts will be displayed below the crystalline (as demonstrated in the following picture), to give a hint to users that they can operate the object by “IJKLUO” six Keys in the keyboard.
-
-
- 
-
-7)	When an object is chosen, gaze at other Anchor Objects and Air Tap, you can switch the currently-chosen object.
-8)	When an object is chosen, Air Tap at the blank area outside other objects, you can cancel the chosen object.
-9)	When no object is chosen, Air Tap at the blank area outside all objects you will exit the Anchor edit model and enclosed box and crystalline will disappear. At the same time, the position of the galaxy will be stored and the galaxy will return to the position if spatial recognition is commensurate after starting HoloLens.
-
+Note:
+  * when an object is selected, you can Air Tap at a blank area to unselect the object.
+  * when no object is selected, you can Air Tap at a blank area to exit the **Anchor Editing Mode**, where the surrounding boxes and crystalline would all disappear, and the positions of objects will be saved so that on next boot all the positions would be automatically restored if the space matches.
 
 ## Multi-Input Manager Module
 
