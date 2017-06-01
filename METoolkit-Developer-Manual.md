@@ -268,6 +268,11 @@ Now you can build and install the app to HoloLens to see the results.
 
 6. Build and then install the app on HoloLens to check the results.
 
+7. After the app started, follow the steps below to **upload an Anchor**:
+  * First check if the positions of objects are desirable.
+  * Air Tap at any place.
+  * Now the uploading process should have begun, and the focal icon would turn into "Loading" status.
+  * Upon success, the focal icon would restore to normal and a success hint will appear.
 
 ## Multi-Input Manager Module
 
