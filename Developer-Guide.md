@@ -1,6 +1,6 @@
 ## Overview
 
-This guide will get you start making your one-stop app with ME-Live!. The ME-Live! is composed of two main products: MeshExpert Suite and [METoolkit](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide/_edit#app-development-with-metoolkit).
+This guide walks you through the process of building your one-stop app using ME-Live!. The ME-Live! is composed of two main products: MeshExpert Suite and [METoolkit](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide/_edit#app-development-with-metoolkit).
 
 MeshExpert Suite provides you with a way to use amazing features of ME-Live!, like the following:
     
@@ -14,15 +14,17 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 
 ## Development Environment
 
-It’s recommended to install a single ME-Live! development environment module. The basic requirements for software and hardware are as follows:
+The ME-Live! development environment, which can be installed as a single module, provides you a set of processes and tools used to help you create product. Following are the prerequisites for installing ME-Live! development evnironment.
+
+> It’s recommended to install a single ME-Live! development environment module. The basic requirements for software and hardware are as follows: (remove this paragraph later)
 
 ### Hardware Requirement
 
-For the convenience of adjusting MR apps in development, developer version must be installed the following hardware:
+> For the convenience of adjusting MR apps in development, developer version must be installed the following hardware: (replace or remove) 
 
 | Device | Quantity | Purpose | Remark |
 |:---:|:---:|:---:|:---:|
-| Live Workstation host | One set | Install MeshExpert system suite and establish Live Workstation | Required |
+| Live Workstation host | One set | Install MeshExpert suite and establish Live Workstation | Required |
 | Live Rig | One set | Synthesize MR graphic images | Required |
 | HoloLens | At least one set | Release MR apps as synchronous terminal adjustment | Required |
 | Surface | Optional | Release UWP apps as synchronous terminal adjustment | Optional |
