@@ -69,8 +69,7 @@ If you need to assemble Workstation by yourselves, please refer to the following
 |**Mainboard**        |M.2 SSD or PCI-E SSD supported   |                       |
 |**Memory**           |16GB two-channel  DDR4 or above  |                       |
 |**Hard disk**        |500GB M.2 SSD or PCIE SSD        |SAMSUNG 850 EVO 500G M.2 SSD **recommended**.|
-|**Operating system** |Windows 10 64bit                 |1.	only 64-digit system installation supported
-Early Windows versions, such as Windows 7/8 and Server, are not supported at present.|
+|**Operating system** |Windows 10 64bit                 |1. only 64-digit system installation supported. 2. Early Windows versions, such as Windows 7/8 and Server, are not supported at present.|
 ### Assembly Steps
 Workstation access steps are as follows:
 
