@@ -63,7 +63,7 @@ Please use Unity 5.5 or later to develop your apps. (Unity 5.5.1 recommended).
 
 What you'll need is Visual Studio 2015 Community V3 or later. Check out [Windows Dev Center](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools#immersive_headset_development_.28minimum.29) for details.
 
-> Make sure that you have the latest Windows 10 SDK installed, otherwise you cannot use the HoloLens to debug your app.
+> Make sure that you have the latest Windows 10 SDK installed. Otherwise you cannot use the HoloLens to debug your app.
 
 #### METoolkit
 
@@ -77,9 +77,9 @@ You will find the METoolkit package, which can be imported into your Unity proje
 
 METoolkit is an ME-DataMix (MeshExpert: DataMix - MR Data Integration Platform) client development toolkit. It provides a growing range of function modules and SDK to help developers develop AR apps based on Hololens and integrate with ME-HoloServer.
 
-METoolkit is also a development engine based on Unity 3D Platform. Relying on powerful features of Unity3D, METoolkit is able to run on different devices or platforms such as HoloLens, Surface, iOS device, Android device, and PC.
+METoolkit is also a development engine based on Unity 3D platform. Relying on powerful features of Unity3D, METoolkit is able to run on different devices or platforms such as HoloLens, Surface, iOS device, Android device, and PC.
 
-> Platform related features, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the [METoolkit Features](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#metoolkit-features) for details.
+> Platform related features, such as spatial anchors, gesture recognition, may be unavailable on some platforms. Please read the [METoolkit Features](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#metoolkit-features) for details.
 
 ### METoolkit Features
 
@@ -91,8 +91,8 @@ METoolkit is also a development engine based on Unity 3D Platform. Relying on po
     + BlockMenu: Block menu module can be used to make various menus, especially suitable for AR/VR environment.
     + Anchor：Space location module can be used to set up one or more spatial anchors and sharing its location using ME-HoloServer (HoloLens only).
     + Capture&Share: Take a picture or make a video and share through ME-HoloServer (HoloLens only).
-    + Collaboration: Collaboration module uses ME-HoloServer for sending/receiving messages. It calls for developers to conduct second development in a way of room. (modify this sentence)
-    + Live!: the module in support of ME-Live!. It includes a complete set of panel controlling ME-Live! and function so that it’s easy to change other AR apps to Live! (modify this sentence)
+    + Collaboration: Collaboration module uses ME-HoloServer for sending/receiving messages.
+    + Live!: Provides a control panel and relevant functions so that developers can easily migrate the older AR application to Live！.
     + Utility: Provides a series of utilities.
 
 ### METoolkit Structure
