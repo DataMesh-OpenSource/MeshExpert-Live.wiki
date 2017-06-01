@@ -175,7 +175,7 @@ Now you can build and install the app to HoloLens to see the results.
 
 1. After starting the app in HoloLens, you shall see three objects in front of you.
 
-2. Air Tap at any place to enter the Anchor adjustment mode. Now every anchor you created would show up with bounds with a blue crystalline at the base position indicating the position of the Anchor.
+2. Air Tap at any place to enter the Anchor adjustment mode. Now every anchor you created would show up with bounds and with a blue crystalline at the base position indicating the position of the Anchor.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/7636848/26663242/fb0911cc-46bb-11e7-918d-e88e1368d0f9.png" width="500">
