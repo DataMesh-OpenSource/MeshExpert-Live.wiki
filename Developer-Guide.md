@@ -77,11 +77,11 @@ You will find the METoolkit package, which can be imported into your Unity proje
 
 ### METoolkit Overview
 
-METoolkit is an ME-DataMix (MeshExpert: DataMix MR Data Integration Platform) client development toolkit and it provides a series of function modules and SDK. Developers find it easy to develop AR apps based on Hololens and integrate them to ME-HoloServer.
+METoolkit is an ME-DataMix (MeshExpert: DataMix - MR Data Integration Platform) client development toolkit. It provides a growing range of function modules and SDK to help developers develop AR apps based on Hololens and integrate with ME-HoloServer.
 
-METoolkit is a set of development engine based on Unity 3D Platform.  Depending on Unity3D, it is capable of crossing platforms as it is able to run on different platforms such as HoloLens, Surface, iOS, Android, and PC, to meet the needs of developers as much as possible.
+METoolkit is also a development engine based on Unity 3D Platform. Relying on powerful features of Unity3D, METoolkit is able to run on different devices or platforms such as HoloLens, Surface, iOS device, Android device, and PC.
 
-`Remark: functions of some platforms, such as WorldAnchors, gestural input, may be invalid on other platforms. Please read the document for each function module carefully.`
+> Platform related functions, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the document for details.
 
 ### METoolkit Features (original: METollkit function list)
 
