@@ -121,8 +121,8 @@ width="500">
 
 #### PC Standalone Setting
 
-1. Choose Player Setting in BuildSetting and open PC Mac & Linux Standalone.
-2. Open Other Setting and change "API Compatibility level" to ".Net 2.0" under Optimization(do not choose Net 20. Subset!)
+1. Choose `Player Setting` in `Build Settings` and open PC Mac & Linux Standalone.
+2. Open `Other Setting` and change `API Compatibility level` to `.Net 2.0` under Optimization(do not choose Net 2.0 Subset!)
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26622845/55ac8e2c-461e-11e7-922f-51a7effea618.png" width="500">
@@ -131,10 +131,10 @@ width="500">
 
 #### Windows Stroe Setting
 
-1. Switch to WindowsStore in BuildSetting
-    + Choose Universal 10 in SDK
-    + Choose Hololens in Target (for different platforms)
-    + Choose D3D in UWP Build Type
+1. Switch to WindowsStore in `Build Settings`
+    + Choose Universal 10 in `SDK`
+    + Choose Hololens in `Target` (for different platforms)
+    + Choose D3D in `UWP Build Type`
     + Choose Build And Run on
     + Make "Unity C# Projects" option checked. (Be sure to check Unity C# Projects)
 
@@ -143,15 +143,15 @@ width="500">
 <p align="center"><em>Windows Store Setting</em></p>
 </p>
 
-2. Open Player Setting and choose Windows Store.
-3. Choose VR Support in Other Setting and choose HoloLens.
+2. Open `Player Setting` and choose Windows Store.
+3. Choose VR Support in `Other Setting` and have HoloLens checked.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26623099/346c882e-461f-11e7-9a13-a2966c2f6c5f.png" width="500">
 <p align="center"><em>Windows Store Setting</em></p>
 </p>
 
-4. Choose Capabilities in Publishing Settings (according to need)
+4. Choose Capabilities in `Publishing Settings` (according to need)
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26623115/45686fd0-461f-11e7-854d-fe1b04b67ce4.png" width="500">
@@ -160,14 +160,14 @@ width="500">
 
 ### Start Using METoolkit
 
-> We will use METoolkit to make a simple app so that you can preliminarily know about the core function of Mesh Expert.
+We will use METoolkit to build a simple app so that you can preliminarily know about the core function of Mesh Expert.
 
-#### Ready for Usage
+#### Prepare
 
 + Ensure Mesh Expert has been installed in the host and its relevant services have been started.
 + Set up Unity Project and set the scenes according to the requirements of HoloLens (refer to Holograms 101E Document)
-+ Establish an object in the scene and set its position as (0, 0, 5)
-+ Guide METoolkit to Unity Project
++ Create an object in the scene and set its position as (0, 0, 5)
++ Import METoolkit into this Unity Project
 + Enter DataMesh/ARModule/Entrence/ Catalog and drag MEHoloEntrance that has been made in advance into Unity Scene.
 + Choose MEHoloEntrance in the scene and click “Create All MEHolo Module” Button on Inspector Panel.
 
@@ -180,7 +180,7 @@ width="500">
 
 + Add an object in the scene and name it as “App”
 + Add a script on the object and name it as “GettingStartedSample.cs”
-+ Copy the following codes to the script.
++ Copy and paste the following codes to the script.
 
 ```c#
 using System.Collections;
@@ -210,7 +210,8 @@ public class GettingStartedSample : MonoBehaviour, IMessageHandler
         collaborationManager = CollaborationManager.Instance;
         collaborationManager.appId = 9999;
         collaborationManager.roomId = "Room1";
-        collaborationManager.serverHost = "192.168.2.50";
+        //replace with the IP of the machine on wihch MeshExpert has been installed.
+        collaborationManager.serverHost = "192.168.2.50"; 
 
         collaborationManager.AddMessageHandler(this);
 
@@ -271,29 +272,26 @@ public class GettingStartedSample : MonoBehaviour, IMessageHandler
 }
 ```
 
-`Remark: As for IP address marked in red in codes, please change it to IP address of MeshExpert Host.`
+#### Object Property
 
-#### Object Property Setting
-
-+ Click App in the scene and check its Inspector Panel.
-+ Drag Cube in the scene to Cube Property on Panel as demonstrated in the following picture:
++ Click object `App' in the scene and check its Inspector Panel.
++ Drag object 'Cube' in the scene to Cube Property on Panel as demonstrated in the following picture:
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26623909/d198c5f2-4621-11e7-92c8-6594245976af.png" width="500">
 <p align="center"><em>Object Property Setting</em></p>
 </p>
 
-#### Operational Testing
+#### Runtime Tests
 
-+ Release apps to Hololens (specific methods are in official software documents)
-+ Check HoloLens Wi-Fi setting to ensure the machine in which MeshExpert has been installed and it are in the same LAN.
-+ Check MeshExpert Server to ensure its normal starting.
-+ Operate apps on Hololens
-+ After starting, you will see a cube in front of your eyes.
-+ Start apps in Unity and then move or revolve the cube in Scene.
++ Deploy the app to Hololens (check out [Microsoft Doc](https://docs.microsoft.com/en-us/hololens/hololens-install-apps))
++ Check if the HoloLens and the machine on which MeshExpert has been installed are in the same LAN environment.
++ Check if MeshExpert Server is running.
++ Launch the app on HoloLens. You will see a cube in front of your eyes.
++ Launch the app in Unity and then move or revolve the cube in Scene.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/4099195/26624011/29ee5596-4622-11e7-95dc-afedabdd64fc.png">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26624011/29ee5596-4622-11e7-95dc-afedabdd64fc.png" width="300">
 <p align="center"><em>Cube</em></p>
 </p>
 
