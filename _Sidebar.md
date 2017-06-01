@@ -33,6 +33,15 @@
     + [Development Project Setting][dev_guide_appDev_setting]
     + [Start Using METoolkit][dev_guide_appDev_start]
 * [METoolkit-Developer-Manual][METoolkit_manual]
+  - [Integrated Entrypoint][Integrated-Entrypoint]
+  - [WorldAnchor Controller Module][WorldAnchor-Controller-Module]
+  - [Multi-Input Manager Module][Multi-Input-Manager-Module]
+  - [Speech Manager Module][Speech-Manager-Module]
+  - [Cursor Module][Cursor-Module]
+  - [BlockMenu Module][BlockMenu-Module]
+  - [Collaboration Module][Collaboration-Module]
+  - [Live Controller Module][Live-Controller-Module]
+  - [Configuration Files][Configuration-Files]
 
 [home]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki
 [getting_started]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started
@@ -63,3 +72,12 @@
 
 
 [METoolkit_manual]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual
+[Integrated-Entrypoint]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#integrated-entrypoint
+[WorldAnchor-Controller-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#worldanchor-controller-module
+[Multi-Input-Manager-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#multi-input-manager-module
+[Speech-Manager-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#speech-manager-module
+[Cursor-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#cursor-module
+[BlockMenu-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#blockmenu-module
+[Collaboration-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#collaboration-module
+[Live-Controller-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#live-controller-module
+[Configuration-Files]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#configuration-files
