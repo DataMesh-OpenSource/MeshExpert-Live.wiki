@@ -10,13 +10,9 @@ MeshExpert Suite provides you with a way to use amazing features of ME-Live!, li
 
 METoolkit provides not only multiple APIs could be used to communicate with MeshExpert, but also common modules. METoolkit will give you an idea of how things are working internally, which helps you to design and develop your own collaborated application.
 
-> This chapter will introduce details about how to use ME Live! to conduct one-stop app development, adjustment, installation, and management. The whole ME Live! is composed of two parts: MeshExpert system suite and METoolkit development tool. MeshExpert is to provide developers with ME Live!  Basic service platform, including synchronously uploading resources, multi- device graphic collaboration and app installation and management; METoolkit provides packaging of the interface which conducts communication with MeshExpert and abstract some public app modules for the convenience of design and development of collaborated apps by users. (remove this paragraph later)
-
 ## Development Environment
 
-The ME-Live! development environment, which can be installed as a single module, provides you a set of processes and tools used to help you create the product. Following are the prerequisites for installing ME-Live! development environment.
-
-> It’s recommended to install a single ME-Live! development environment module. The basic requirements for software and hardware are as follows: (remove this paragraph later)
+The ME-Live! development environment, which can be installed on a single node (recommended), provides you a set of processes and tools used to help you create the product. Following are the prerequisites for installing ME-Live! development environment.
 
 ### Hardware Requirement
 
@@ -25,13 +21,13 @@ The ME-Live! development environment, which can be installed as a single module,
 | Device | Quantity | Purpose | Remark |
 |:---:|:---:|:---:|:---:|
 | Live Workstation host | One set | Install MeshExpert suite and establish Live Workstation | Required |
-| Live Rig | One set | Synthesize MR graphic images | Required |
-| HoloLens | At least one set | Release MR apps as synchronous terminal adjustment | Required |
-| Surface | Optional | Release UWP apps as synchronous terminal adjustment | Optional |
-| IPhone/IPad | Optional | Adjust and release IOS VR apps | Optional |
-| Android | Optional | Adjust and release Android apps | Optional |
+| Live Rig | One set | Synthesize the 3D hologrms| Required |
+| HoloLens | At least one set | Debug and release your mix-reality apps | Required |
+| Surface | Optional | Debug and release UWP apps | Optional |
+| IPhone/IPad | Optional | Debug and release IOS virtual-reality apps | Optional |
+| Android | Optional | Debug and release Android apps | Optional |
 
-Except for MeshExpert suite, Live Workstation can directly serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic requirements for hardware are as follows:
+Live Workstation can directly, without MeshExpert Suite, serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic hardware requirements are as follows:
 
 | Item | Requirements |
 |:---:|:---|
@@ -41,16 +37,17 @@ Except for MeshExpert suite, Live Workstation can directly serve as the developm
 
 As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started#install-the-rig)
 
+The required devices (HoloLens, Surface, IPhone/IPad and Android Phone) and its quantity are determined by your needs, but it is recommended to prepare a Hololens for the purpose of debugging. (`Not necessary`)
 
 > You can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
 
 ### Software Requirement
 
-ME-Live! Development environment can be directly synthesized on Live Workstation host so as to adjust ME Live! apps when using MeshExpert suite.
+ME-Live! Development environment can be directly set up on Live Workstation host so that you can easily debug your app using MeshExpert suite.
 
 #### Supported operating systems
 
-Based on 64-digit Windows 10, ME-Live! is not in support of Home Edition version. The requirements for Windows 10 that you can choose are as follows:
+ME-Live! supports only Windows 10 now. The detailed requirement is as follows:
 
 | Operating system | Version |
 |:---:|:---:|
@@ -60,13 +57,15 @@ Based on 64-digit Windows 10, ME-Live! is not in support of Home Edition version
 
 #### Unity
 
-Please use Unity 5.5 or later to develop your apps. It’s recommended to use Unity 5.5.1. Please visit Unity Web to download all kinds of it. As for Unity installation and usage, please refer to the corresponding versions in Unity Documentation. 
+Please use Unity 5.5 or later to develop your apps. (Unity 5.5.1 recommended).
+
+> You can download the Unity [here](https://unity3d.com/get-unity/download/archive). For detailed installation and usage of Unity, check out [Unity Documentation](https://docs.unity3d.com/Manual/index.html).
 
 #### Visual Studio 2015 V3
 
-Use Visual Studio in ME Live! to conduct app development, test, compiling and packaging. If we need to use Visual Studio 2015 Community V3 over, please refer to the requirements of Software Developer Center to download the corresponding app software.
+What you'll need is Visual Studio 2015 Community V3 or later. Check out [Windows Dev Center](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools#immersive_headset_development_.28minimum.29) for details.
 
-`Remark: it’s required to ensure the latest Windows 10 SDK chosen in Visual Studio 2015 V3 installation. If we cannot directly use Hololens to make an adjustment, we can install Hololens Emulator.`
+> Make sure that you have the latest Windows 10 SDK installed, otherwise you cannot use the HoloLens to debug your app.
 
 #### METoolkit
 
