@@ -16,8 +16,6 @@ The ME-Live! development environment, which can be installed on a single node (r
 
 ### Hardware Requirement
 
-> For the convenience of adjusting MR apps in development, developer version must be installed the following hardware: (replace or remove) 
-
 | Device | Quantity | Purpose | Remark |
 |:---:|:---:|:---:|:---:|
 | Live Workstation host | One set | Install MeshExpert suite and establish Live Workstation | Required |
@@ -37,7 +35,7 @@ Live Workstation can directly, without MeshExpert Suite, serve as the developmen
 
 As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started#install-the-rig)
 
-The required devices (HoloLens, Surface, IPhone/IPad and Android Phone) and its quantity are determined by your needs, but it is recommended to prepare a Hololens for the purpose of debugging. (`Not necessary`)
+The required devices (HoloLens, Surface, IPhone/IPad and Android Phone) and its quantity are determined by your needs, but it is recommended to prepare a Hololens for the purpose of debugging.
 
 > You can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
 
