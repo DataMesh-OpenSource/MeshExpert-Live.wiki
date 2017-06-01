@@ -62,8 +62,8 @@ You can install the app by using MeshExpert manager.
 To meet the need of 3D synthesis and recording of ME Live！, Workstation is required to be capable of certain calculations. Standard Workstation suite offered by DataMesh is preferred.
 If you need to assemble Workstation by yourselves, please refer to the following recommended hardware specifications.
 
-| item                   | specification               |   remark   |
-|:----------------------:|:----------------------------|:-----------------------------------|
+| item                   | specification                       |   remark   |
+|:----------------------:|:------------------------------------|:-----------------------------------|
 |**CPU**                 |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
 |**GPU**              |Nvidia GeForce GTX 1070 or above|1. GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported. 2. GTX1070 single cassette is in support of 1080P video transcoding with eight-time rate. 3. AMD video card is not supported at present.|
 |**Mainboard**        |M.2 SSD or PCI-E SSD supported   |                       |
