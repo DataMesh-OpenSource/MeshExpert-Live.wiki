@@ -49,4 +49,37 @@ d) If operational method of response function of clicking object is used, please
 
 e) Test in Unity. Open “Simulate Gaze” on InputManager module. Then adjust the camera, fix the sight on the target object and click Enter to simulate Air Tap
 
+* **Manipulation or Navigation is invalid.**
+
+f) Confirm MultiInputManager has been started.
+
+g) Confirm whether MultiInputManager has been switched to the corresponding recognition model. Use ChangeToManipulationRecognizer() and ChangeToNavigationRecognizer() to conduct switch.
+
+## Collaboration Module
+* **Collaboration Module fails to work.**
+
+a) Check all devices in the same network or not.
+
+b) Check the setting of all devices to ensure they have right server IP.
+
+* **There is some delay in collaboration**
+
+c) Delivery interval of Collaboration Server is 100ms. Thus delay within about 100ms is reasonable.
+
+d) If time for delay is too long. Please check whether the network is stable and the loading situation of Server Host.
+
+## Live Module
+* **Jam occurs soon after starting**
+
+a) Please check Quality setting and vertical synchronization in all running models has been closed. In the condition of opening vertical synchronization, jam when starting Live may occur, including Editor Environment and Standalone Environment.
+* **Live Workstation cannot be connected to HoloLens SpectatorView**
+
+b) Check HoloLens and Live Workstation are in the same network.
+
+c) Check SpectatorView app on HoloLens has been started. If necessary, repeat starting the app.
+
+d) Check whether SpectatorView Listen Port Setting in Live Workstation and setting of SpectatorView in HoloLens are commensurate.
+
+
+
 
