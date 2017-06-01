@@ -82,6 +82,9 @@ Next, let us create our first demo app following the procedures below.
 3. Set up METoolkit modules (refer to the ME-HoloEntrance instructions in the previous section).
 4. Confirm to check Anchor, Input and Cursor Modules in HoloEntrance.
 
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26660808/039b6628-46ad-11e7-926d-03080e78ebd7.png" width="250">
+</p>
 
 ## Multi-Input Manager Module
 
