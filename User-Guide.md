@@ -3,7 +3,7 @@ ME-Live! includes a complete set of hardware, support software and apps. The gui
 ## System Structure
 Live! is composed of two parts:
   * <b>Live Rig</b>: a set of movable video device with a function of getting  video and location information of the real world.
-  * <b>Live WorkStation</b>: a graphic work station with high performance used for carrying out holographic program and synthesizing holographic video in real time.
+  * <b>Live WorkStation</b>: a graphic workstation with high performance used for carrying out holographic program and synthesizing holographic video in real time.
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26622840/4dfc5ee6-461e-11e7-9ee2-215810049b79.png" width="500">
 <p align="center"><em>ME-Live! System Structure</em></p>
