@@ -26,17 +26,17 @@ Live! Rig is composed of the following components:
 * HoloLens
 * Tripod
 * Accessories for fixing
-Remark: HoloLens is responsible for providing site position information.  If other devices which can provide position information are wanted, HoloLens can be replaced. If real-time synchronization of site position information (such as fixing the camera stand) is not required, HoloLens can be removed.
+> Remark: HoloLens is responsible for providing site position information.  If other devices which can provide position information are wanted, HoloLens can be replaced. If real-time synchronization of site position information (such as fixing the camera stand) is not required, HoloLens can be removed.
 ### Assembly
 Assembly is aimed to fixing the complete set of device firmly so as to reduce unstable factors, such as shake, when using it.
 Ways of assembly and connection will be different as requirements for site and devices chosen are different. If devices not recommended are chosen, please adjust the way of connection by yourselves.
 
 | item                 | Function           |   specification   |
 |:--------------------:|:------------------|:-----------------------------------|
-|** HoloLens stand        |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
-|** Digital camera        |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
-|** Tripod/head           |Support camera and HoloLens firmly|                       |
-|** Other sccessories     |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|**HoloLens stand**    |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
+|**Digital camera**    |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
+|**Tripod/head**       |Support camera and HoloLens firmly|                       |
+|**Other sccessories** |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
 
 The assembly process of RIG suite is demonstrated in Picture 3 and steps are as follows:
 1. Fix HoloLens on the stand especially used for it.
@@ -56,7 +56,7 @@ This program is generally used as it can be a match for any Live! Workstation ap
 You can find the app from MeshExpert suite or download the corresponding version from Git. Website is: https://github.com/DataMesh-OpenSource/MeshExpert-Live
 
 You can install the app by using MeshExpert manager.
-Remark: please confirm whether the app version is a match for the version of METoolkit in use.
+> Remark: please confirm whether the app version is a match for the version of METoolkit in use.
 ## Workstation Installation
 ### Hardware Requirements
 To meet the need of 3D synthesis and recording of ME Live！, Workstation is required to be capable of certain calculations. Standard Workstation suite offered by DataMesh is preferred.
@@ -64,15 +64,13 @@ If you need to assemble Workstation by yourselves, please refer to the following
 
 | item                   | specification               |   remark   |
 |:----------------------:|:----------------------------|:-----------------------------------|
-|##CPU              |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
-|##GPU              |Nvidia GeForce GTX 1070 or above|1.	GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported.
-2.	GTX1070 single cassette is in support of 1080P video transcoding with eight-time rate.
-3.	AMD video card is not supported at present.
-|
-|**Mainboard        |Support camera and HoloLens firmly|                       |
-|**Memory           |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
-|**Hard disk        |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
-|**Operating system |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|**CPU**                 |Intel Skylake 6700k or above AMD Ryzen 1700X or above | |
+|**GPU**              |Nvidia GeForce GTX 1070 or above|1. GPU is required to have x264API code in support of NVENC. Visit https://developer.nvidia.com/video-encode-decode-gpu-support-matrix#Encoder and check the GPU list supported. 2. GTX1070 single cassette is in support of 1080P video transcoding with eight-time rate. 3. AMD video card is not supported at present.|
+|**Mainboard**        |M.2 SSD or PCI-E SSD supported   |                       |
+|**Memory**           |16GB two-channel  DDR4 or above  |                       |
+|**Hard disk**        |500GB M.2 SSD or PCIE SSD        |SAMSUNG 850 EVO 500G M.2 SSD **recommended**.|
+|**Operating system** |Windows 10 64bit                 |1.	only 64-digit system installation supported
+Early Windows versions, such as Windows 7/8 and Server, are not supported at present.|
 ### Assembly Steps
 Workstation access steps are as follows:
 
