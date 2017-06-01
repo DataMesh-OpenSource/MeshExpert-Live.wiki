@@ -85,7 +85,7 @@ METoolkit is also a development engine based on Unity 3D Platform. Relying on po
 
 ### METoolkit Features
 
-1. MEHoloSDK: providing a set of APIs used to work with ME-HoloServer, check out [MEHoloSDK documentation]().
+1. MEHoloSDK: providing a set of APIs used to work with ME-HoloServer, check out [MEHoloSDK documentation](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#meholosdk-documentation).
 2. ARModule: various function modules for AR development, including:
     + MultiInput: MultiInput module provides a set of input methods, such as a keyboard, mouse, touch screen and spatial gesture.
     + Speech: Speech input module (HoloLens only).
