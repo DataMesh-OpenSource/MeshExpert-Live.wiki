@@ -583,3 +583,205 @@ Cursor helps users to get accurate gazing positions, much like a mouse cursor. I
 ## Live Controller Module
 
 ## Configuration Files
+
+## MEHoloSDK Documentation
+
+### Used Scene
+
+As for packaging of data upload and download, 。HttpClient、WebSocketc communication, serialization, deserialization, ME-Holo SDK is of help to developers to develop front-end application based on HoloServer communication and interface deal. In addition, based on cross-platform solution of Xamarin, it offers SDK including various architectures such as UWP, .Net Framework 4.5+, Xamarin IOS, Xamarin Android, Windows 8 and Windows Phone 8.1. It supports development and synchronously display apps on multiple devices such as Unity, HoloLens, Surface Studio, Windows7-10, iPhone and Android.
+
+### SDK Access
+
+SDK now has two versions supported, namely UWP and Unity
+1)	Open Unity and guide unity package directly from Assets->Import Package->Custom Package to any sub-catalog of Assets files.
+2)	Under guided MEHoloSDK-Plugins-Unity, change all dll files to be in support of Editor and Standalone platform only.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26666994/85def26c-46d5-11e7-93f4-48cb566ea468.png" width="500">
+</p>
+
+Under guided MEHoloSDK-Plugins-UWP, change all dll files to be in support of WSAPlayer only.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26667023/aaaaa58c-46d5-11e7-9076-0006ff5181a1.png" width="500">
+</p>
+
+After guiding SDK to Unity, develop according to Doc on Unity and UWP Platform.
+
+### Function and API
+
+#### Picture Uploading
+
+App programs in different devices are capable of uploading pictures to HoloCloud-Share (Social) through picture uploading function of Holo Connector SDK. SDK offers two ways of uploading pictures: the local pictures can be uploaded by contents or by acquiring routes. But it’s required to specify the absolute route of pictures. Compared with the latter one, the former one is better as it acquires and uploads picture contents (byte array of pictures).
+
+1. Local Picture Uploading
+
+```c#
+//UWP
+public async Task<HoloServerResp<string>> UploadImage(string fileName, string filePath, int appId, string token, string tags)
+{
+}
+
+
+//Unity
+public HoloServerResp<string> UploadImage(string fileName, string filePath, int appId, string token, string tags)
+{
+}
+```
+
+| Parameter | Type | Description |
+|:---:|:---:|:---:|
+| filename | string | the name of the picture |
+| filePath | string | the file path |
+| appId | int | the project id |
+| token | string | the access token |
+| tags | string | tags |
+
+`example:`
+
+```c#
+//UWP
+var resultUWP = await api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
+
+//Unity
+var resultUnity = api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
+```
+
+2. Upload by picture content
+
+```c#
+//UWP
+public async Task<HoloServerResp<string>> UploadImage(string fileName, byte[] fileBytes, int appId, string token, string tags)
+{
+}
+
+//Unity
+public HoloServerResp<string> UploadImage(string fileName, byte[] fileBytes, int appId, string token, string tags)
+{
+}
+```
+
+| Parameter | Type | Description |
+|:---:|:---:|:---:|
+| filename | string | the name of the picture |
+| fileBytes | byte array | the content of the image |
+| appId | int | the project id |
+| token | string | the access token |
+| tags | string | tags |
+
+`example`
+
+```c#
+var bytes = File.ReadAllBytes(filePath);
+
+//UWP
+var resultUWP = await api.UploadImage("name", bytes, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
+
+//Unity
+var resultUnity = api.UploadImage("name", bytes, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
+```
+
+#### Picture Download
+
+Downloading pictures can be achieved from HoloCloud Share (Social). Two ways are offered by SDK: Download to local and acquire picture contents. The former one is for the convenience of subsequent operations for developers and the latter one is used for directly getting the scenes in pictures.
+
+1. Download to Local
+
+```c#
+//UWP
+public async Task DownloadImage(string imageId, string organizationId, string imageType, string xtoken, string downloadPath)
+{
+}
+
+//Unity
+public void DownloadImage(string imageId, string organizationId, string imageType, string xtoken, string downloadPath)
+{
+}
+```
+
+| Parameter | Type | Description |
+|:---:|:---:|:---:|
+| imageId | string | the image id |
+| organizationId | string | the organization id |
+| imageType | string | indicate the image type |
+| xtoken | string | the access token |
+| downloadPath | string | the file path include file name |
+
+`example`
+
+```c#
+//UWP
+await api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003", "original", "token", localPath);
+
+//Unity
+api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003", "original", "token", localPath);
+```
+
+2. Acquire picture contents
+
+```c#
+//UWP
+public async Task<byte[]> DownloadImage(string imageId, string organizationId, string imageType, string xtoken)
+{
+}
+
+//Untiy
+public byte[] DownloadImage(string imageId, string organizationId, string imageType, string xtoken)
+{
+}
+```
+
+| Parameter | Type | Description |
+|:---:|:---:|:---:|
+| imageId | string | the image id |
+| organizationId | string | the organization id |
+| imageType | string | indicate the image type |
+| xtoken | string | the access token |
+
+`example`
+
+```c#
+//UWP
+var fileBytesUWP = await api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003", "original", "token");
+
+//Unity
+var fileBytesUntity = api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003", "original", "token");
+
+```
+
+#### File Upload
+
+You can use this method to upload the local file to MEHolo Server.
+
+```c#
+//UWP
+public async Task<HoloServerResp<string>> UploadFile(string fileName, string filePath, int blockIndex, int appId, string token)
+{
+}
+
+//Unity
+public HoloServerResp<string> UploadFile(string fileName, string filePath, int blockIndex, int appId, string token)
+{
+}
+```
+
+| Parameter | Type | Description |
+|:---:|:---:|:---:|
+| fileName | string | the name of the file |
+| filePath | string | the file path |
+| blockIndex | int | indicate the index of the file blocks |
+| appId | int | the app id |
+| token | string | the access token |
+
+`example`
+
+```c#
+//UWP
+var responseUWP = await api.UploadFile("a.mp4", filePath, 0, 1, "token");
+
+//Unity
+var responseUnity = api.UploadFile("a.mp4", filePath, 0, 1, "token");
+
+//Check progress
+var progress = api.CheckProgress("a.mp4");
+```
