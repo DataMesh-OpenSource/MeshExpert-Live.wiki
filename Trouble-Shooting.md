@@ -21,7 +21,7 @@ d) Check whether HoloLens is closed or in the sleep state. If yes, please open o
 e) Try to delete App in holoLens
 
 f) Repeat trying to start. If there is still any problem, try to delete VisualStudio Project and release it again from Unity.
-** Anchor Module
+## Anchor Module
 * **When starting SceneAnchorController, you will see double groups of ghosting on frame and crystalline.**
 
 a) Check whether MEHolo/AnchorManager/AnchorCamera Object in the scene is active. The main camera, which is required for following other cameras, must be kept active when starting it. It can not be covered, otherwise the position of other cameras will never be synchronized to the position of the main camera.
