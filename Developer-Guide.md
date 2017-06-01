@@ -69,9 +69,9 @@ What you'll need is Visual Studio 2015 Community V3 or later. Check out [Windows
 
 #### METoolkit
 
-METoolkit is a set of Unity plug-in. It combines MeshExpert API and multiple applied function modules. Based on MeshExpert, Hololens apps can be developed easily through METoolkit.
+The METoolkit is a Unity plug-in that integrates the MeshExpert API and various functional modules. It can help you easily develop MeshExpert-based HoloLens application.
 
-MeshExpert system suite includes METoolkit package and we can use it as long as we guide it into Unity project.
+You will find the METoolkit package, which can be imported into your Unity project, in MeshExpert suite.
 
 ## App Development with METoolkit
 
