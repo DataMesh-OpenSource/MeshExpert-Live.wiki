@@ -293,8 +293,8 @@ public class GettingStartedSample : MonoBehaviour, IMessageHandler
 + Start apps in Unity and then move or revolve the cube in Scene.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/4099195/26624011/29ee5596-4622-11e7-95dc-afedabdd64fc.png" width="500">
+<img src="https://cloud.githubusercontent.com/assets/4099195/26624011/29ee5596-4622-11e7-95dc-afedabdd64fc.png">
 <p align="center"><em>Cube</em></p>
 </p>
 
-+ Check the cube in Hololens and you will see the cube in Unity and it is moving synchronously.
++ Check the cube in Hololens and you will see the cube, in Unity, is moving synchronously.
