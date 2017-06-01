@@ -231,39 +231,39 @@ Now you can build and install the app to HoloLens to see the results.
 4. Open class **SceneAnchorSample** to add the **OnTapUpload()** method:
 
 ```C#
-    private void OnTapUpload(int count)
+private void OnTapUpload(int count)
+{
+    CursorController.Instance.isBusy = true;
+    SceneAnchorController.Instance.UploadAnchor((bool success, string error) =>
     {
-        CursorController.Instance.isBusy = true;
-        SceneAnchorController.Instance.UploadAnchor((bool success, string error) =>
+        CursorController.Instance.isBusy = false;
+        if (success)
         {
-            CursorController.Instance.isBusy = false;
-            if (success)
-            {
-                CursorController.Instance.ShowInfo("Upload Anchor Success!");
-            }
-            else
-            {
-                CursorController.Instance.ShowInfo("Upload Error! reason is: " + error);
-            }
-        });
-    }
+            CursorController.Instance.ShowInfo("Upload Anchor Success!");
+        }
+        else
+        {
+            CursorController.Instance.ShowInfo("Upload Error! reason is: " + error);
+        }
+    });
+}
 ```
 
-5. In the **WaitForInit()** method, modify the processor method of Air Tap to **OnTapUpload()**.
+5. In the **WaitForInit()** method, modify the processor method of Air Tap to **OnTapUpload()**:
 
 ```C#
-    private IEnumerator WaitForInit()
+private IEnumerator WaitForInit()
+{
+    MEHoloEntrance entrance = MEHoloEntrance.Instance;
+    while (!entrance.HasInit)
     {
-        MEHoloEntrance entrance = MEHoloEntrance.Instance;
-        while (!entrance.HasInit)
-        {
-            yield return null;
-        }
-
-        // Todo: Begin your logic
-        inputManager = MultiInputManager.Instance;
-        inputManager.cbTap += OnTapUpload;
+        yield return null;
     }
+
+    // Todo: Begin your logic
+    inputManager = MultiInputManager.Instance;
+    inputManager.cbTap += OnTapUpload;
+}
 ```
 
 6. Build and then install the app on HoloLens to check the results.
@@ -273,6 +273,59 @@ Now you can build and install the app to HoloLens to see the results.
   * Air Tap at any place.
   * Now the uploading process should have begun, and the focal icon would turn into "Loading" status.
   * Upon success, the focal icon would restore to normal and a success hint will appear.
+
+
+### Download Anchor
+
+1. To download an anchor from the workstation, you need to make sure you have already uploaded an anchor following the instructions in previous section.
+
+2. Open "**SceneAnchorSample**" class to add the "**OnTapDownload()**" method below:
+
+```C#
+private void OnTapDownload(int count)
+{
+    CursorController.Instance.isBusy = true;
+    SceneAnchorController.Instance.DownloadAnchor((bool success, string error) =>
+    {
+        CursorController.Instance.isBusy = false;
+        if (success)
+        {
+            CursorController.Instance.ShowInfo("Download Anchor Success!");
+        }
+        else
+        {
+            CursorController.Instance.ShowInfo("Download Error! reason is: " + error);
+        }
+    });
+}
+```
+
+3. In the **WaitForInit()** method, modify the processor method of Air Tap to **OnTapDownload()**:
+
+```C#
+private IEnumerator WaitForInit()
+{
+    MEHoloEntrance entrance = MEHoloEntrance.Instance;
+    while (!entrance.HasInit)
+    {
+        yield return null;
+    }
+
+    // Todo: Begin your logic
+    inputManager = MultiInputManager.Instance;
+    inputManager.cbTap += OnTapDownload;
+}
+```
+
+4. Build and then install the app to HoloLens.
+
+5. After the app started, follow the steps below to **download an Anchor**:
+  * Air Tap at any place.
+  * The downloading process would automatically start, and the focal icon will turn into "Loading" status.
+  * After finished, the focal icon would restore to normal status and a success hint would show up.
+  * If the anchor is successfully downloaded, and the scenes scanned by HoloLens match the downloaded data, the Anchor objects would appear at where the previously uploaded Anchors positioned.
+
+> Note: in order to actually see the objects re-positioning by the downloaded Anchors, you may need to upload a moved Anchor and then download it. If so, you need to move the Anchor and upload it following the instructions in the previous two sections.
 
 ## Multi-Input Manager Module
 
