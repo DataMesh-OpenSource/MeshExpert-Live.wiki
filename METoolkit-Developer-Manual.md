@@ -520,9 +520,61 @@ public void OpenMenuAction ()
 }
 ```
 
-> Note: The codes above add a voice command "**Open Menu**", and in its action part, we print a log message. SpeechManager currently supports both **English** and **Chinese**. You could add a command in Chinese to try it out yourself.
+> Note: The codes above add a voice command "**Open Menu**", and in its action part, we print a log message. SpeechManager currently supports both **English** and **Chinese**. You can add a command in Chinese to try it out yourself.
 
 ## Cursor Module
+
+### Functionalities
+
+Cursor helps users to get accurate gazing positions, much like a mouse cursor. It could also be used to carry some context information.
+
+### Use of CursorController
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+
+2. Set up METoolkit modules (refer to the ME-HoloEntrance instructions), and make sure to check **Cursor** and **Input** modules in MEHoloEntrance.
+
+3. Create a CursorController module, check "**AutoTurnOn**" in **CursorController** ( or leave it unchecked and manually enable the Cursor in code):
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26668235/585635e8-46db-11e7-83be-2f674aeb3497.png" width="320">
+</p>
+
+4. Create a new **Cube** positioned right ahead of the camera. Run it with Unity and you will see a hand-shaped Icon when the camera focused on the cube. This depends on the **Collider** of the Cube, that is, when the collider is touched the hand-shaped icon appears.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26668237/5b900036-46db-11e7-99a0-ecb854d17490.png" width="320">
+</p>
+
+  When the focus moved away from the Cube, the cursor restore to normal.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26668239/5daaa1dc-46db-11e7-9004-ce9c7c8893a7.png" width="500">
+</p>
+
+### More about CursorController
+
+1. Developers can manually turn the CursorController on or off by the following codes:
+
+```C#
+    CursorController.Instance.TurnOn();  // Enable CursorController
+    CursorController.Instance.TurnOff(); // Disable CursorController
+```
+
+2. You can display some textual information on the Cursor using:
+
+```C#
+       string str = "ShowStringInfo";
+       CursorController.Instance.ShowInfo(str);
+```
+
+3. Cursor could be used to report a "**busy**" status to users. That is, developers can set the status of a cursor to "busy" so that the cursor would turn into a "**loading**" icon to send a "busy" message to the user.
+
+```C#
+    CursorController.Instance.isBusy = true;
+```
+
+> Note: The code above sets the Cursor to a "busy" status. However, this status is merely a visual display and the app is not interrupted at all, which means users could still operate under the busy status. To actually block user operations, you need extra codes to do it. 
 
 ## BlockMenu Module
 
