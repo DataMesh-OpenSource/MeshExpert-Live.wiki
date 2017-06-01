@@ -1862,44 +1862,44 @@ SyncTimeClient syncTimeClient = new SyncTimeClient("ws://192.168.1.142:8823/sync
 //UWP
 try
 {
-  syncTimeClient.StartSyncTime();
+    syncTimeClient.StartSyncTime();
 
-  Task.Delay(3000).Wait();
-  int i = 0;
-  while (i < 8000)
-  {
-    Task.Delay(100).Wait();
-    if (!syncTimeClient.SyncTimeRunning)
-      continue;
-    i++;
-    Debug.WriteLine("deley = " + syncTimeClient.Delay);
-  }
+    Task.Delay(3000).Wait();
+    int i = 0;
+    while (i < 8000)
+    {
+        Task.Delay(100).Wait();
+        if (!syncTimeClient.SyncTimeRunning)
+            continue;
+        i++;
+        Debug.WriteLine("deley = " + syncTimeClient.Delay);
+    }
 }
 finally
 {
-  syncTimeClient.Terminate();
-  Task.Delay(3000).Wait();
+    syncTimeClient.Terminate();
+    Task.Delay(3000).Wait();
 }
 
 //Unity
 try
 {
-  syncTimeClient.StartSyncTime();
+    syncTimeClient.StartSyncTime();
 
-  Thread.Sleep(3000);
-  int i = 0;
-  while (i < 8000)
-  {
-    Thread.Sleep(100);
-    if (!syncTimeClient.SyncTimeRunning)
-      continue;
-    i++;
-    Debug.WriteLine("deley = " + syncTimeClient.Delay);
-  }
+    Thread.Sleep(3000);
+    int i = 0;
+    while (i < 8000)
+    {
+        Thread.Sleep(100);
+        if (!syncTimeClient.SyncTimeRunning)
+            continue;
+        i++;
+        Debug.WriteLine("deley = " + syncTimeClient.Delay);
+    }
 }
 finally
 {
-  syncTimeClient.Terminate();
-  Thread.Sleep(3000);
+    syncTimeClient.Terminate();
+    Thread.Sleep(3000);
 }
 ```
