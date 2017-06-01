@@ -43,6 +43,8 @@
   - [Live Controller Module][Live-Controller-Module]
   - [Configuration Files][Configuration-Files]
 
+* [Trouble Shooting][trouble_shooting]
+
 [home]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki
 [getting_started]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started
 [product_spec]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Product-Specifications
@@ -81,3 +83,5 @@
 [Collaboration-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#collaboration-module
 [Live-Controller-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#live-controller-module
 [Configuration-Files]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#configuration-files
+
+[trouble_shooting]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting
