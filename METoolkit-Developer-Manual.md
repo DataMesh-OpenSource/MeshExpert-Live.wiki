@@ -960,23 +960,24 @@ namespace DataMesh.AR.Samples.Collaboration
 
 ## Configuration Files
 
+
 ## MEHoloSDK Documentation
 
 ### Used Scene
 
-As for packaging of data upload and download, 。HttpClient、WebSocketc communication, serialization, deserialization, ME-Holo SDK is of help to developers to develop front-end application based on HoloServer communication and interface deal. In addition, based on cross-platform solution of Xamarin, it offers SDK including various architectures such as UWP, .Net Framework 4.5+, Xamarin IOS, Xamarin Android, Windows 8 and Windows Phone 8.1. It supports development and synchronously display apps on multiple devices such as Unity, HoloLens, Surface Studio, Windows7-10, iPhone and Android.
+As for packaging of data upload and download, 。HttpClient、WebSocketc communication, serialization, deserialization, ME-Holo SDK is of help to developers to develop front-end application based on HoloServer communication and interface deal. In addition, based on a cross-platform solution of Xamarin, it offers SDK including various architectures such as UWP, .Net Framework 4.5+, Xamarin IOS, Xamarin Android, Windows 8 and Windows Phone 8.1. It supports development and synchronously display apps on multiple devices such as Unity, HoloLens, Surface Studio, Windows7-10, iPhone, and Android.
 
 ### SDK Access
 
 SDK now has two versions supported, namely UWP and Unity
 1)	Open Unity and guide unity package directly from Assets->Import Package->Custom Package to any sub-catalog of Assets files.
-2)	Under guided MEHoloSDK-Plugins-Unity, change all dll files to be in support of Editor and Standalone platform only.
+2)	Under guided MEHoloSDK-Plugins-Unity, change all DLL files to be in support of Editor and Standalone platform only.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26666994/85def26c-46d5-11e7-93f4-48cb566ea468.png" width="500">
 </p>
 
-Under guided MEHoloSDK-Plugins-UWP, change all dll files to be in support of WSAPlayer only.
+Under guided MEHoloSDK-Plugins-UWP, change all DLL files to be in support of WSAPlayer only.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/4099195/26667023/aaaaa58c-46d5-11e7-9076-0006ff5181a1.png" width="500">
@@ -998,27 +999,27 @@ public async Task<HoloServerResp<string>> UploadImage(string fileName, string fi
 {
 }
 
-
 //Unity
 public HoloServerResp<string> UploadImage(string fileName, string filePath, int appId, string token, string tags)
 {
 }
 ```
 
-| Parameter | Type | Description |
-|:---:|:---:|:---:|
-| filename | string | the name of the picture |
-| filePath | string | the file path |
-| appId | int | the project id |
-| token | string | the access token |
-| tags | string | tags |
+**Parameters**
 
-`example:`
+|   Name   |  Type  |       Description       |
+| :------: | :----: | :---------------------: |
+| filename | string | the name of the picture |
+| filePath | string |      the file path      |
+|  appId   |  int   |     the project id      |
+|  token   | string |    the access token     |
+|   tags   | string |          tags           |
+
+> Demo code
 
 ```c#
 //UWP
 var resultUWP = await api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
-
 //Unity
 var resultUnity = api.UploadImage("name", path, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
 ```
@@ -1037,22 +1038,22 @@ public HoloServerResp<string> UploadImage(string fileName, byte[] fileBytes, int
 }
 ```
 
-| Parameter | Type | Description |
-|:---:|:---:|:---:|
-| filename | string | the name of the picture |
-| fileBytes | byte array | the content of the image |
-| appId | int | the project id |
-| token | string | the access token |
-| tags | string | tags |
+**Parameters**
 
-`example`
+|   Name    |    Type    |       Description        |
+| :-------: | :--------: | :----------------------: |
+| filename  |   string   | the name of the picture  |
+| fileBytes | byte array | the content of the image |
+|   appId   |    int     |      the project id      |
+|   token   |   string   |     the access token     |
+|   tags    |   string   |           tags           |
+
+> Demo code
 
 ```c#
 var bytes = File.ReadAllBytes(filePath);
-
 //UWP
 var resultUWP = await api.UploadImage("name", bytes, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
-
 //Unity
 var resultUnity = api.UploadImage("name", bytes, 1111, "3ACE54EFC4B267908AB5210EDFB16A3F", "");
 ```
@@ -1075,15 +1076,17 @@ public void DownloadImage(string imageId, string organizationId, string imageTyp
 }
 ```
 
-| Parameter | Type | Description |
-|:---:|:---:|:---:|
-| imageId | string | the image id |
-| organizationId | string | the organization id |
-| imageType | string | indicate the image type |
-| xtoken | string | the access token |
-| downloadPath | string | the file path include file name |
+**Parameters**
 
-`example`
+|      Name      |  Type  |           Description           |
+| :------------: | :----: | :-----------------------------: |
+|    imageId     | string |          the image id           |
+| organizationId | string |       the organization id       |
+|   imageType    | string |     indicate the image type     |
+|     xtoken     | string |        the access token         |
+|  downloadPath  | string | the file path include file name |
+
+> Demo code
 
 ```c#
 //UWP
@@ -1093,7 +1096,7 @@ await api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003",
 api.DownloadImage("05c4d859-8a42-46ae-b2d0-28e0f45aa633EWApUUPTI", "1003", "original", "token", localPath);
 ```
 
-2. Acquire picture contents
+2. Get picture contents
 
 ```c#
 //UWP
@@ -1107,14 +1110,16 @@ public byte[] DownloadImage(string imageId, string organizationId, string imageT
 }
 ```
 
-| Parameter | Type | Description |
-|:---:|:---:|:---:|
-| imageId | string | the image id |
-| organizationId | string | the organization id |
-| imageType | string | indicate the image type |
-| xtoken | string | the access token |
+**Parameters**
 
-`example`
+|      Name      |  Type  |       Description       |
+| :------------: | :----: | :---------------------: |
+|    imageId     | string |      the image id       |
+| organizationId | string |   the organization id   |
+|   imageType    | string | indicate the image type |
+|     xtoken     | string |    the access token     |
+
+> Demo code
 
 ```c#
 //UWP
@@ -1141,15 +1146,17 @@ public HoloServerResp<string> UploadFile(string fileName, string filePath, int b
 }
 ```
 
-| Parameter | Type | Description |
-|:---:|:---:|:---:|
-| fileName | string | the name of the file |
-| filePath | string | the file path |
-| blockIndex | int | indicate the index of the file blocks |
-| appId | int | the app id |
-| token | string | the access token |
+**Parameters**
 
-`example`
+|    Name    |  Type  |              Description              |
+| :--------: | :----: | :-----------------------------------: |
+|  fileName  | string |         the name of the file          |
+|  filePath  | string |             the file path             |
+| blockIndex |  int   | indicate the index of the file blocks |
+|   appId    |  int   |              the app id               |
+|   token    | string |           the access token            |
+
+> Demo code
 
 ```c#
 //UWP
@@ -1160,4 +1167,457 @@ var responseUnity = api.UploadFile("a.mp4", filePath, 0, 1, "token");
 
 //Check progress
 var progress = api.CheckProgress("a.mp4");
+```
+
+#### File Download
+
+This method is used to download files from MEHolo Server
+
+```c#
+//UWP
+public async Task DownloadFile(string fileId, string token, string downloadPath, int timeout)
+{
+}
+
+//Unity
+public void DownloadFile(string fileId, string token, string downloadPath, int timeout)
+{
+}
+```
+
+**Parameters**
+
+|     Name     |  Type  |        Description         |
+| :----------: | :----: | :------------------------: |
+|    fileId    | string |        the file id         |
+|    token     | string |      the access token      |
+| downloadPath | string |       the file path        |
+|   timeout    |  int   | indicate the timeout value |
+
+> Demo code
+
+```c#
+//UWP
+await api.DownloadFile(fileId, token, downloadPath, 40);
+
+//Unity
+api.DownloadFile(fileId, token, downloadPath, 40);  
+```
+
+#### Get Lecture List
+
+This method is used for getting lecture list.
+
+```c#
+//UWP
+public async Task<List<Lecture>> GetLectures(string token)
+{
+}
+
+//Unity
+public List<Lecture> GetLectures(string token)
+{
+}
+```
+
+**Parameters**
+
+| Name  |  Type  |   Description    |
+| :---: | :----: | :--------------: |
+| token | string | the access token |
+
+> Demo code
+
+```c#
+//UWP
+var lectures = await api.GetLectures(token);
+
+//Unity
+var lectures = api.GetLectures(token);
+```
+
+> Detailed lecture information is required for some method, which can be retrieved from the lecture list.
+
+> ```c#
+> //get a certain lecture
+> var lecture = lectures[0];
+>
+> //get a lecutre's content
+> var lectureContent = lecture.LectureContent[0];
+>
+> //get the name of the video
+> var videoName = lectureContent.VideoName;
+>
+> //get screenshot prefix
+> var screenshotPrefix = lectureContent.ScreenshotPrefix;
+>
+> //get the name of the model
+> var modelName = lectureContent.ModelName;
+>
+> //get hls url
+> var hlsUrl = lecture.HlsBaseUrl + "/" + lectureContent.HlsSubLocation + "/" + lectureContent.HlsName;
+> ```
+
+#### Video Download
+
+This method is used to download a specific video.
+
+```c#
+//UWP
+public async Task<byte[]> DownloadVideoLecture(string videoName, string token)
+{
+}
+
+//Unity
+public byte[] DownloadVideoLecture(string videoName, string token)
+{
+}
+```
+
+**Parameters**
+
+|   Name    |  Type  |      Description      |
+| :-------: | :----: | :-------------------: |
+| videoName | string | the name of the video |
+|   token   | string |   the access token    |
+
+> Demo code
+
+```c#
+//UWP
+var videoBytes = await api.DownloadVideoLecture(videoName, token);
+
+//Unity
+var videoBytes = api.DownloadVideoLecture(videoName, token);
+```
+
+####  Get Thumbnail of Video
+
+This method is used to get the thumbnail of a certain video. 
+
+```c#
+//UWP
+public async Task<byte[]> DownloadThumbnail(string screenshotPrefix, string token)
+{
+}
+
+//Unity
+public byte[] DownloadThumbnail(string screenshotPrefix, string token)
+{
+}
+```
+
+**Parameters**
+
+| Name             | Type   | Description                          |
+| ---------------- | ------ | ------------------------------------ |
+| screenshotPrefix | string | you can get it from the lecture list |
+| token            | string | the access token                     |
+
+> Demo code	
+
+```c#
+//UWP
+var thumbnail = await api.DownloadThumbnail(screenshotPrefix, token);
+
+//Unity
+var thumbnail = api.DownloadThumbnail(screenshotPrefix, token);
+```
+
+#### Model Download
+
+This method is used to download a specific model.
+
+```c#
+//UWP
+public async Task<byte[]> DownloadModel(string modelName, string token, int timeout)
+{
+}
+
+//Unity
+public byte[] DownloadModel(string modelName, string token, int timeout)
+{
+}
+```
+
+**Parameters**
+
+| Name      | Type   | Description                      |
+| --------- | ------ | -------------------------------- |
+| modelName | string | you can get it from lecture list |
+| token     | string | the access token                 |
+
+> Demo code
+
+```c#
+//UWP
+var model = await api.DownloadModel(modelName, token, 40);
+
+//Unity
+var model = api.DownloadModel(modelName, token, 40);
+```
+
+#### Check If the Anchor Exists
+
+This method is used to check if the given anchor file exists in the room managed by the MEHolo Server.
+
+```c#
+//UWP
+public async Task<bool> Exists(int app, string room)
+{
+}
+
+//Unity
+public bool Exists(int app, string room)
+{
+}
+```
+
+**Parameters**
+
+| Name | Type   | Description          |
+| ---- | ------ | -------------------- |
+| app  | int    | the project id       |
+| room | string | the name of the room |
+
+> Demo code
+
+```c#
+//UWP
+var result = await api.Exists(1, room);
+
+//Unity
+var result = api.Exists(1, room);
+```
+
+#### Anchor Upload
+
+This method is used to upload an anchor file to MEHolo Server.
+
+```c#
+//UWP
+public async Task<bool> UploadAnchor(int app, string room, string fileName, byte[] fileBytes)
+{
+}
+
+//Unity
+public bool UploadAnchor(int app, string room, string fileName, byte[] fileBytes)
+{
+}
+```
+
+**Parameters**
+
+| Name      | Type   | Description                    |
+| --------- | ------ | ------------------------------ |
+| app       | int    | the project id                 |
+| room      | string | the name of the room           |
+| fileName  | string | the anchor file name           |
+| fileBytes | byte[] | the content of the anchor file |
+
+> Demo code
+
+```c#
+byte[] bytes = DoGetBytesFromFile();
+
+//UWP
+var result = await api.UploadAnchor(1, room, "a.json", bytes);
+
+//Unity
+var result = api.UploadAnchor(1, room, "a.json", bytes);
+```
+
+#### Anchor Download
+
+This method is used to download anchor file.
+
+```c#
+//UWP
+public async Task<byte[]> DownloadAnchor(int app, string room)
+{
+}
+
+//Unity
+public byte[] DownloadAnchor(int app, string room)
+{
+}
+```
+
+**Parameters**
+
+| Name | Type   | Description    |
+| ---- | ------ | -------------- |
+| app  | int    | the project id |
+| room | string | the room name  |
+
+> Demo code
+
+```c#
+//UWP
+var anchor = await api.DownloadAnchor(1, room);
+
+//Unity
+var anchor = api.DownloadAnchor(1, room);
+```
+
+#### Enter room
+
+Multiple devices can be accessible to a certain room by this function. If the local room is empty, initialize the room according to the site scene. If succeeding to entering the room, developers will get an initial time.
+
+```c#
+//UWP
+public async Task<bool> EnterAppRoom(int app, string room, SceneObjects initialScene)
+{
+}
+
+//Unity
+public bool EnterAppRoom(int app, string room, SceneObjects initialScene)
+{
+}
+```
+
+**Parameters**
+
+| Name         | Type         | Description              |
+| ------------ | ------------ | ------------------------ |
+| app          | int          | the project id           |
+| room         | string       | the room name            |
+| initialScene | SceneObjects | the initial scene object |
+
+> Demo code
+
+```c#
+var scene = new SceneObjects();
+scene.ShowObjectDic.Add("showid111", new ShowObject("showid111", true, new[] { 1.5f }, new[]{ 1.2f }) { obj_type = "type1" });
+
+//UWP
+var initTime = await api.EnterAppRoom(1, room, scene);
+//Unity
+var initTime = api.EnterAppRoom(1, room, scene);
+```
+
+#### Check If the Room Is Empty
+
+This method is used to check if a certain room is empty.
+
+```c#
+//UWP
+public async Task<bool> QueryAppRoom(int app, string room)
+{
+}
+
+//Unity
+public bool QueryAppRoom(int app, string room)
+{
+}
+```
+
+**Parameters**
+
+| Name | Type   | Description    |
+| ---- | ------ | -------------- |
+| app  | int    | the project id |
+| room | string | the room name  |
+
+> Demo code
+
+```c#
+//UWP
+var isEmpty = await api.QueryAppRoom(1, room);
+
+//Unity
+var isEmpty = api.QueryAppRoom(1, room);
+```
+
+#### Initialize room
+
+This method is used to initialize the scene of a certain room,
+
+```c#
+//UWP
+public async Task InitRoom(SceneObjects scene, int app, string room)
+{
+}
+
+//Unity
+public void InitRoom(SceneObjects scene, int app, string room)
+{
+}
+```
+
+**Parameters**
+
+| Name  | Type         | Description     |
+| ----- | ------------ | --------------- |
+| scene | SceneObjects | the local scene |
+| app   | int          | the project id  |
+| room  | string       | the room name   |
+
+> Demo code
+
+```c#
+//UWP
+await InitRoom(scene, 1, room);
+
+//Unity
+InitRoom(scene, 1, room);
+```
+
+#### Sync Time
+
+Developers can use this function to get the time delay of Local and MEHolo Server. The unit is the tick, namely 100 nanoseconds.
+
+```c#
+public void StartSyncTime()
+{
+}
+```
+
+> Demo code 
+
+```c#
+SyncTimeClient syncTimeClient = new SyncTimeClient("ws://192.168.1.142:8823/sync/time");
+//UWP
+try
+{
+  syncTimeClient.StartSyncTime();
+
+  Task.Delay(3000).Wait();
+  int i = 0;
+  while (i < 8000)
+  {
+    Task.Delay(100).Wait();
+    if (!syncTimeClient.SyncTimeRunning)
+      continue;
+    i++;
+    Debug.WriteLine("deley = " + syncTimeClient.Delay);
+  }
+}
+finally
+{
+  syncTimeClient.Terminate();
+  Task.Delay(3000).Wait();
+}
+
+//Unity
+try
+{
+  syncTimeClient.StartSyncTime();
+
+  Thread.Sleep(3000);
+  int i = 0;
+  while (i < 8000)
+  {
+    Thread.Sleep(100);
+    if (!syncTimeClient.SyncTimeRunning)
+      continue;
+    i++;
+    Debug.WriteLine("deley = " + syncTimeClient.Delay);
+  }
+}
+finally
+{
+  syncTimeClient.Terminate();
+  Thread.Sleep(3000);
+}
 ```
