@@ -655,6 +655,93 @@ If you need sub-menus, you can click "**Create Sub Panel**" and fill the informa
 
 Lastly, do not forget to click "**Save**" button when you finish editing to save your work.
 
+### Prepare Your Project
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+2. Create three objects: Cube, Sphere, Cylinder, and place them in a position where the camera can capture.
+3. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
+4. Confirm to check BlockMenuManager, Input, and Cursor Modules in HoloEntrance.
+
+### Add a Menu
+
+It's easy to add a menu to the scene, as you can drag the previously saved menu data (the JSON file) to the MenuManager.
+
+1. Find and choose "**MEHolo/BlockMenuManager**" in the Hierarchy View.
+2. Locate the saved menu data from the Project view, and drag it to the "**Menu Data List**" property in the Inspector view of BlockMenuManager.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26671007/92102f72-46e6-11e7-9cce-16f5d737a88a.png" width="600">
+</p>
+
+3. Now you can see that the menu data have been imported.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26671008/92e2dd0a-46e6-11e7-9f7e-d166beca32fc.png" width="320">
+</p>
+
+
+### Use a Menu
+
+1. Create an object named "**App**" in Hierarchy view.
+
+2. Add a new module with name "**BlockMenuSample**" and then save.
+
+3. Open the "**BlockMenuSample**" module to add the following codes:
+
+```C#
+using System.Collections;
+using UnityEngine;
+using DataMesh.AR;
+using DataMesh.AR.UI;
+using DataMesh.AR.Interactive;
+
+public class MenuSample : MonoBehaviour
+{
+    private MultiInputManager inputManager;
+    private BlockMenuManager menuManager;
+    private BlockMenu mainMenu;
+
+    // Use this for initialization
+    void Start ()
+    {
+        StartCoroutine(WaitForInit());
+	}
+
+    private IEnumerator WaitForInit()
+    {
+        MEHoloEntrance entrance = MEHoloEntrance.Instance;
+        while (!entrance.HasInit)
+        {
+            yield return null;
+        }
+
+        // Todo: Begin your logic
+        menuManager = BlockMenuManager.Instance;
+        mainMenu = menuManager.GetMenu("MainMenu");
+        mainMenu.RegistButtonClick("button1", OnClickButton1);
+
+        inputManager = MultiInputManager.Instance;
+        inputManager.cbTap = OnTap;
+    }
+
+    private void OnTap(int count)
+    {
+        menuManager.OpenMenu(mainMenu);
+    }
+
+    private void OnClickButton1()
+    {
+        Debug.Log("Click Button!");
+        CursorController.Instance.ShowInfo("Click Button!");
+    }
+}
+```
+
+4. Now you can build and install the app to HoloLens to see the results.
+
+> Note: You can also use our demo code directly at "**Assets/DataMesh/Samples/Menu**".
+
+5. How to operate the menu? You can Air Tap at any place to open the main menu. And if you gaze at the left-upper corner of any menu buttons, it will open its sub-menu if present, and if you Air Tap at the same time you the hint text will show up.
 
 ## Collaboration Module
 
