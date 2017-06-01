@@ -14,7 +14,7 @@ METoolkit provides not only multiple APIs could be used to communicate with Mesh
 
 ## Development Environment
 
-The ME-Live! development environment, which can be installed as a single module, provides you a set of processes and tools used to help you create product. Following are the prerequisites for installing ME-Live! development evnironment.
+The ME-Live! development environment, which can be installed as a single module, provides you a set of processes and tools used to help you create the product. Following are the prerequisites for installing ME-Live! development environment.
 
 > It’s recommended to install a single ME-Live! development environment module. The basic requirements for software and hardware are as follows: (remove this paragraph later)
 
@@ -31,17 +31,18 @@ The ME-Live! development environment, which can be installed as a single module,
 | IPhone/IPad | Optional | Adjust and release IOS VR apps | Optional |
 | Android | Optional | Adjust and release Android apps | Optional |
 
-Except MeshExpert system suite, Live Workstation can directly serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic requirements for hardware are as follows:
+Except for MeshExpert suite, Live Workstation can directly serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic requirements for hardware are as follows:
 
 | Item | Requirements |
 |:---:|:---|
 | Cpu | Intel i5/i7 Quad, AMD Ryzen 1600 or higher |
-| Memory | >= 8GB |
-| Hard disk space | >= 100GB; SSD recommended |
+| Memory | 8GB+ |
+| Hard disk space | 100GB+; SSD recommended |
 
 As for Live RIG hardware configuration and installation configuration, please refer to [RIG Installation in Usage Guide for ME Live!](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Getting-Started#install-the-rig)
 
-Developers can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
+
+> You can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
 
 ### Software Requirement
 
