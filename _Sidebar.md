@@ -42,7 +42,6 @@
   - [Collaboration Module][Collaboration-Module]
   - [Live Controller Module][Live-Controller-Module]
   - [Configuration Files][Configuration-Files]
-
 * [Trouble Shooting][trouble_shooting]
 
 [home]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki
