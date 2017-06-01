@@ -81,7 +81,7 @@ METoolkit is an ME-DataMix (MeshExpert: DataMix - MR Data Integration Platform) 
 
 METoolkit is also a development engine based on Unity 3D Platform. Relying on powerful features of Unity3D, METoolkit is able to run on different devices or platforms such as HoloLens, Surface, iOS device, Android device, and PC.
 
-> Platform related features, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the [METoolkit Features]() for details.
+> Platform related features, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the [METoolkit Features](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#metoolkit-features) for details.
 
 ### METoolkit Features
 
