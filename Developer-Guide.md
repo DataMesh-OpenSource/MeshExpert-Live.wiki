@@ -81,19 +81,19 @@ METoolkit is an ME-DataMix (MeshExpert: DataMix - MR Data Integration Platform) 
 
 METoolkit is also a development engine based on Unity 3D Platform. Relying on powerful features of Unity3D, METoolkit is able to run on different devices or platforms such as HoloLens, Surface, iOS device, Android device, and PC.
 
-> Platform related functions, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the document for details.
+> Platform related features, such as Spatial anchors, Gesture recognition, may be unavailable on some platforms. Please read the [METoolkit Features]() for details.
 
-### METoolkit Features (original: METollkit function list)
+### METoolkit Features
 
-1. MEHoloSDK: SDK connected to ME-HoloServer, please refer to the relevant documents.
-2. ARModule: various function modules base on AR, including:
-    + MultiInput: comprehensive input module integrating input ways, such as a keyboard, mouse, touch screen and spatial gesture.
-    + Speech: speech input module (only Hololens is valid at present).
+1. MEHoloSDK: providing a set of APIs used to work with ME-HoloServer, check out [MEHoloSDK documentation]().
+2. ARModule: various function modules for AR development, including:
+    + MultiInput: MultiInput module provides a set of input methods, such as a keyboard, mouse, touch screen and spatial gesture.
+    + Speech: Speech input module (HoloLens only).
     + Cursor: AR/VR cursor.
-    + BlockMenu: block menu module used for making various menus, especially suitable for AR/VR environment.
-    + Anchor：space location module used for setting up one or more WorldAnchors and sharing its location based on ME-HoloServer (only Hololens is valid).
-    + Capture&Share: take a picture or make a video and share through ME-HoloServer (only Hololens is valid).
-    + Collaboration: Collaboration module through ME-HoloServer’s sending messages. It calls for developers to conduct second development in a way of room.
+    + BlockMenu: Block menu module can be used to make various menus, especially suitable for AR/VR environment.
+    + Anchor：Space location module can be used to set up one or more spatial anchors and sharing its location using ME-HoloServer (HoloLens only).
+    + Capture&Share: Take a picture or make a video and share through ME-HoloServer (HoloLens only).
+    + Collaboration: Collaboration module uses ME-HoloServer for sending/receiving messages. It calls for developers to conduct second development in a way of room. (modify this sentence)
     + Live!: the module in support of ME-Live!. It includes a complete set of panel controlling ME-Live! and function so that it’s easy to change other AR apps to Live!
     + Utility: offer a series of applied functions.
 
