@@ -22,6 +22,16 @@
   - [Uninstall][user_guide_uninstall]
   - [Built-in Apps][user_guide_built-in_apps]
 * [Developer Guide][dev_guide]
+  - [Overview][dev_guide_overview]
+  - [Development Environment][dev_guide_devEnv]
+    + [Hardware Requirement][dev_guide_devEnv_hr]
+    + [Software Requirement][dev_guide_devEnv_sr]
+  - [App Development with METoolkit][dev_guide_appDev]
+    + [METoolkit Overview][dev_guide_appDev_overview]
+    + [METoolkit Features][dev_guide_appDev_features]
+    + [METoolkit Structure][dev_guide_appDev_structure]
+    + [Development Project Setting][dev_guide_appDev_setting]
+    + [Start Using METoolkit][dev_guide_appDev_start]
 * [METoolkit-Developer-Manual][METoolkit_manual]
 
 [home]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki
@@ -38,5 +48,18 @@
 [user_guide_app_management]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/User-Guide#app-management
 [user_guide_uninstall]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/User-Guide#uninstall
 [user_guide_built-in_apps]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/User-Guide#built-in-apps
+
 [dev_guide]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide
+[dev_guide_overview]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#overview
+[dev_guide_devEnv]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#development-environment
+[dev_guide_devEnv_hr]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#hardware-requirement
+[dev_guide_devEnv_sr]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#software-requirement
+[dev_guide_appDev]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#app-development-with-metoolkit
+[dev_guide_appDev_overview]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#metoolkit-overview
+[dev_guide_appDev_features]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#metoolkit-features-original-metollkit-function-list
+[dev_guide_appDev_structure]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#toolkit-structure
+[dev_guide_appDev_setting]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#development-project-setting
+[dev_guide_appDev_start]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide#start-using-metoolkit
+
+
 [METoolkit_manual]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual
