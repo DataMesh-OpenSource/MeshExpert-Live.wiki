@@ -176,6 +176,7 @@ Click Delete to strip the device of occupation of license.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26625694/79e99eca-4627-11e7-9e85-877711462243.png" width="500"><p align="center">
+
 ## App Management
 ### Release
 Visit http://localhost/admin and choose Application. Release apps that have been packaged in App Center for the convenience of managing and installing them in HoloLens.
