@@ -212,7 +212,7 @@ On Application page, click Update which calls for uploading apps with the same n
 
 Update is in support of replacing apps with the same name.
 
-### Deletion
+### Delete
 Click Delete to remove apps.
 
 <p align="center">
