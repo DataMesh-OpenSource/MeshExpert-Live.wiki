@@ -1,5 +1,5 @@
 ## Project Environment
-* **Stuck in starting program of Unity**
+* **Stuck in starting program Inside Unity**
 
 a) If it is Windows 10, please check whether you have opened “Developer Mode”. If it is not “Developer Mode”, also the project includes HoloLensInputModule, it will result in getting stuck when starting it in Editor Environment.
 * **The position of the object in HoloLens and the preliminarily set one are not commensurate after starting.**
