@@ -595,6 +595,67 @@ BlockMenu has the following main functionalities:
 5. Menu buttons can display pictures and texts.
 
 
+### Menu Editor
+
+BlockMenu has an editor to support easy-editing of the menus.
+
+Open menu "**Window->DataMesh->BlockMenuMaker**" in Unity.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670201/5b940a7a-46e3-11e7-8abb-c9d6ea1b89c5.png" width="250">
+</p>
+
+You will see the main interface of the editor:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670205/5e606a8c-46e3-11e7-8f80-6a81e17d7f39.png" width="320">
+</p>
+
+Click "Create New Menu Configuration". Choose a location in the pop-up box to store the menue, and enter the name for the menu (e.g. "MainMenu.json") to save it as a JSON file.
+
+Enter a name for the panel, which will be used as the unique ID of this panel in the app.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670206/5fd811bc-46e3-11e7-924e-77a0f9501af4.png" width="320">
+</p>
+ 
+Click "Create Root Panel" button, and it will generate the first-level panel with 4 possible buttons.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670207/617e8ffa-46e3-11e7-959a-be9a09da4421.png" width="250">
+</p>
+
+You can choose to edit the add any of the four buttons.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670210/6326b814-46e3-11e7-9b5d-ede4b5f0cbc2.png" width="250">
+</p>
+
+Note that if you choose to use a rectangular picture as the backgroud for a button, you need to set its format as "**Sprite(2D and UI)**".
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670267/9a77aa26-46e3-11e7-8def-29db2c79b824.png" width="400">
+</p>
+
+And you should place your backgroud pictures in "**Assets/Resources/UI/Texture/**" (If this directory not exists, create it manually). When referencing the picture, you only need to fill out its base name without directory and file extension.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670269/9cbb8c08-46e3-11e7-8611-9e14b252f4f7.png" width="250">
+</p>
+
+If you need sub-menus, you can click "**Create Sub Panel**" and fill the information of sub-menus just like the main menu.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26670272/9e3f7f80-46e3-11e7-87fb-cc54810f70f3.png" width="320">
+</p>
+
+> Note: 
+> * The sub panel would block one of the buttons according to the position of its parent button, thus the sub panel has only three buttons available for use.
+> * If you want to show a menu button without binding any actions to it, you could uncheck the "**Clickable**" box so that the button would appear to be grey and unclickable when the menu pops up.
+
+Lastly, do not forget to click "**Save**" button when you finish editing to save your work.
+
+
 ## Collaboration Module
 
 ## Live Controller Module
