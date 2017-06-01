@@ -433,6 +433,16 @@ public class InputSample : MonoBehaviour
 
 > Note: If you run the app in Unity on PC, the **Alt+J/K/L/I/U/O** keys on PC would be mapped to the Navigation gesture on HoloLens. And if you have bound the **Manipulation** gesture, the corresponding keys on PC would be **Shift+J/K/L/I/U/O**.
 
+### Switch between Navigation and Manipulation
+
+The use of **Manipulation** is the same as that of **Navigation**. The difference is that the input parameters of **Manipulation** are the absolute displacement of user's hand in the real world.
+
+Add the following codes in the "**InputSample**" script to options to switch to the **Manipulation** gesture.
+
+```C#
+
+```
+
 ## Speech Manager Module
 
 ## Cursor Module
