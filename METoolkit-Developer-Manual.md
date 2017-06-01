@@ -564,8 +564,8 @@ Cursor helps users to get accurate gazing positions, much like a mouse cursor. I
 2. You can display some textual information on the Cursor using:
 
 ```C#
-       string str = "ShowStringInfo";
-       CursorController.Instance.ShowInfo(str);
+    string str = "ShowStringInfo";
+    CursorController.Instance.ShowInfo(str);
 ```
 
 3. Cursor could be used to report a "**busy**" status to users. That is, developers can set the status of a cursor to "busy" so that the cursor would turn into a "**loading**" icon to send a "busy" message to the user.
