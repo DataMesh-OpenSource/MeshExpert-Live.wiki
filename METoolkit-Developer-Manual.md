@@ -440,10 +440,87 @@ The use of **Manipulation** is the same as that of **Navigation**. The differenc
 Add the following codes in the "**InputSample**" script to options to switch to the **Manipulation** gesture.
 
 ```C#
-
+public void BindinputManager(bool bind, bool isManipulation)
+{
+    if (!bind)
+    {
+        Debug.Log("unbind gesture");
+        inputManager.cbTap -= OnTapped;
+        inputManager.cbNavigationStart -= OnNavigationStart;
+        inputManager.cbNavigationUpdate -= OnNavigationUpdate;
+        inputManager.cbNavigationEnd -= OnNavigationEnd;
+        inputManager.cbManipulationEnd -= OnManipulationEnd;
+        inputManager.cbManipulationStart -= OnManipulationStart;
+        inputManager.cbManipulationUpdate -= OnManipulationUpdate;
+        return;
+    }
+    else
+    {
+        Debug.Log("bind gesture");
+        inputManager.cbTap += OnTapped;
+        if (!isManipulation)
+        {
+            inputManager.ChangeToNavigationRecognizer();
+            inputManager.cbNavigationStart += OnNavigationStart;
+            inputManager.cbNavigationUpdate += OnNavigationUpdate;
+            inputManager.cbNavigationEnd += OnNavigationEnd;
+        }
+        else
+        {
+            inputManager.ChangeToManipulationRecognizer();
+            inputManager.cbManipulationEnd += OnManipulationEnd;
+            inputManager.cbManipulationStart += OnManipulationStart;
+            inputManager.cbManipulationUpdate += OnManipulationUpdate;
+        }
+    }
+}
+private void OnManipulationEnd(Vector3 delta)
+{
+    Debug.Log("Manipulation End");
+}
+private void OnManipulationStart(Vector3 delta)
+{
+    Debug.Log("Manipulation End");
+}
+private void OnManipulationUpdate(Vector3 delta)
+{
+    targetObject.Translate(delta);
+}
 ```
 
 ## Speech Manager Module
+
+### Functionalities
+
+SpeechManager offers voice control of Hololens. Developers could add keywords as control commands alone with corresponding callback methods. If the speech manager is enabled, it will constantly monitor the voice input of HoloLens. And when a voice command is detected, the bound action will take place.
+
+### Use of SpeechManager
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+2. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
+3. Do not check the "**Auto Turn On**" box, and we need to enable or disable voice control manually.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26667234/beab6a98-46d6-11e7-8b32-44c49ef880ea.png" width="320">
+</p>
+
+4. Call **AddKeywords()** method of SpeechManager to add keywords and associated action method for voice commands.
+
+```C#
+void Start () 
+{
+    SpeechManager.Instance.Init(); // manually initialize since we do not check the AutoTurnOn box
+    SpeechManager.Instance.AddKeywords("Open Menu", OpenMenuAction);
+    SpeechManager.Instance.TurnOn(); // now enable voice commands recognition
+}
+
+public void OpenMenuAction ()
+{
+    Debug.Log("Recognize command: Open Menu");
+}
+```
+
+> Note: The codes above add a voice command "**Open Menu**", and in its action part, we print a log message. SpeechManager currently supports both **English** and **Chinese**. You could add a command in Chinese to try it out yourself.
 
 ## Cursor Module
 
