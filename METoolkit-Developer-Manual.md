@@ -958,6 +958,241 @@ namespace DataMesh.AR.Samples.Collaboration
 
 ## Live Controller Module
 
+
+### Functionalities
+
+LiveController provides the following functions:
+
+* Communicate with the [**SpectatorView**](https://github.com/Microsoft/HoloLensCompanionKit/tree/master/SpectatorView "SpectatorView GitHub") of the HoloLens on the Rig to synchronize spacial anchors in real-time.
+* Use of keyboards to adjust the position and angle of the Anchor, if the automatical synchronization failed.
+* Control the upload and download of SpectatorView WorldAnchor via the Workstation.
+* Compose the images captured by the camera on the Rig with virtual scenes, and cast it out.
+* Record the composed video stream as MPEG-4 file with a maximum resolution of 4K.
+
+Please follow the instructions below to create a demo app.
+
+### Prepare Your Project
+
+1. Create a Unity project and set it up accordingly for HoloLens apps (refer to doc "[Holograms 101E](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101e "Holograms 101E")" by Microsoft).
+2. Create a Scene, and save it as "**LiveSample**".
+3. Create a **Cube** object, and place it in a position where the camera can capture.
+4. Set up METoolkit modules (refer to the ME-HoloEntrance instructions).
+5. Confirm to check Anchor, Input, Cursor, Collaboration, and Live Modules in HoloEntrance.
+6. Create a folder name "**StreamingAssets**" under the "**Assets**" directory. Copy file "**CalibrationData.txt**" in "**DataMesh\ARModule\SpectatorView**" to the "**StreamingAssets**" folder we just created.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675720/95d1ce98-46f7-11e7-97d8-3da0496974d1.png" width="250">
+</p>
+
+### Set up Anchor
+
+In the Hierarchy view, locate the "**MEHolo/AnchorManager**" and check it. In the Inspector view, the below panel will show up. Set its parameters on the panel.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675721/96b98882-46f7-11e7-8774-25e0fb300d26.png" width="320">
+</p>
+
+  * **App Id:** the unique ID of the app in 4-bytes integer.
+  * **Room Id:** the unique ID of the room in string. A room in ME-Live! is where players get together and collaborate with each other. Scenes in a room are synchronized via the Workstation.
+  * **Server Host:** the workstation's IP address.
+  * **Server Port:** the port number of the service on the workstation, defaults to 8823.
+  
+In the *Anchor Setting*, set the numbers of anchors you need. Below the input line would appear corresponding numbers of input boxes for each of the anchors.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675723/98188926-46f7-11e7-9d8d-1037f6259cdc.png" width="400">
+</p>
+
+Enter the name for each Anchor, and drag the corresponding object to the input box on the right. You can also create the Anchors by code, and please refer to WorldAnchor samples.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675726/997a7374-46f7-11e7-9692-3b09fc1f455d.png" width="400">
+</p>
+
+### Set up Prameters
+
+In the Hierarchy view, locate the "**MEHolo/LiveController**" and check it. In the Inspector view, the below panel will show up. Set its parameters on the panel or in your code.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675731/9b76d582-46f7-11e7-82e0-2d061781c0a9.png" width="400">
+</p>
+
+* **Listen Port**: set to 8099.
+* **Output Path**: the storage place for video recordings, e.g. "C:\\HologramCapture\\LiveSample\\" (Note the double slashes and the trailing slashes)
+
+### Edit Live Scene
+
+1. Create an object named "**MainApp**" in Hierarchy view.
+
+2. Add a new module "**LiveSample**" and then save.
+
+3. Open the "**LiveSample**" to add the following codes:
+
+```C#
+using System.Collections;
+using UnityEngine;
+using DataMesh.AR;
+using DataMesh.AR.Anchor;
+using DataMesh.AR.Interactive;
+using DataMesh.AR.SpectatorView;
+
+namespace DataMesh.AR.Samples.SpectatorView
+{
+
+    public class LiveSample : MonoBehaviour
+    {
+        private SceneAnchorController anchorController;
+        private MultiInputManager inputManager;
+        private LiveController bevController;
+
+        void Start()
+        {
+            bevController = LiveController.Instance;
+
+            StartCoroutine(WaitForInit());
+        }
+
+        private IEnumerator WaitForInit()
+        {
+            MEHoloEntrance entrance = MEHoloEntrance.Instance;
+
+            while (!entrance.HasInit)
+            {
+                yield return null;
+            }
+            anchorController = SceneAnchorController.Instance;
+
+            anchorController.serverHost = "192.168.8.250";
+            anchorController.serverPort = int.Parse("8823");
+            anchorController.appId = int.Parse("1");
+            anchorController.roomId = "test";
+
+            // Todo: Begin your logic
+            inputManager = MultiInputManager.Instance;
+            inputManager.cbTap += OnTap;
+            
+            bevController.outputPath = "C:\\HologramCapture\\LiveSample\\";
+            bevController.cbStartMoveAnchor = OnStartMoveAnchor;
+            bevController.cbEndMoveAnchor = OnEndMoveAnchor;
+            bevController.listenPort = int.Parse("8099");
+            bevController.TurnOn();
+        }
+        /// <summary>
+        /// Callback function before moveing anchor
+        /// </summary>
+        private void OnStartMoveAnchor()
+        {
+            //Todo Before Moveing Anchor
+        }
+        /// <summary>
+        /// Callback function after moveing anchor
+        /// </summary>
+        private void OnEndMoveAnchor()
+        {
+            //Todo After Moveing Anchor
+        }
+        private void OnTap(int count)
+        {
+            inputManager.cbTap -= OnTap;
+
+            SceneAnchorController.Instance.cbAnchorControlFinish = ModifyAnchorFinish;
+            SceneAnchorController.Instance.TurnOn();
+        }
+
+        private void OnTapUpload(int count)
+        {
+            CursorController.Instance.isBusy = true;
+            SceneAnchorController.Instance.UploadAnchor((bool success, string error) =>
+            {
+                CursorController.Instance.isBusy = false;
+                if (success)
+                {
+                    CursorController.Instance.ShowInfo("Upload Anchor Success!");
+                }
+                else
+                {
+                    CursorController.Instance.ShowInfo("Upload Error! reason is: " + error);
+                }
+            });
+        }
+
+        private void OnTapDownload(int count)
+        {
+            CursorController.Instance.isBusy = true;
+            SceneAnchorController.Instance.DownloadAnchor((bool success, string error) =>
+            {
+                CursorController.Instance.isBusy = false;
+                if (success)
+                {
+                    CursorController.Instance.ShowInfo("Download Anchor Success!");
+                }
+                else
+                {
+                    CursorController.Instance.ShowInfo("Download Error! reason is: " + error);
+                }
+            });
+        }
+
+        private void ModifyAnchorFinish()
+        {
+            SceneAnchorController.Instance.TurnOff();
+            inputManager.cbTap += OnTap;
+        }
+    }
+}
+```
+
+4. Now you can release an "**.exe**" application for the Workstation.
+  * Open "**Edit > Project Settings > Quality**" window in Unity.
+  * Choose "**Simple**" under "**Levels**", and choose "**Don't Sync**" under "**V Sync Count**" in "**Other**". Do this for "**Good**"、"**Beautiful**"、"**Fantastic**" levels.
+  * Open "**File > Build Settings**" window.
+  * Click "**Add Open Scenes**" to add Scene from **LiveSample**.
+  * Change **Platform** to be "**PC, Mac & Linux Standalone**" and click "**Switch Platform**".
+  * Choose "**Windows**" for "**Target Platform**" and "**x86_64**" for "**Architecture**".
+  * Click "**Player Settings**" and click "**PC, Mac & Linux Standalone**" on **Inspector panel**.
+  * Expand "**Other Settings**".
+  * Choose "**.NET 2.0**" for "**API Compatibility level**" under "**Optimization**".
+  * Go back to "**Build Settings**" window and click "**build**". Create a new folder and name it with app name, and save.
+
+### Try Live
+
+1. Start SpectatorView App on the Hololens of the Rig.
+
+2. Start "**.exe**" program on the Workstation.
+
+3. There will be an operation panel on the screen:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675734/9d10dc26-46f7-11e7-9d8f-947fce61e37e.png" width="500">
+</p>
+
+4. Click the "**Connect HoloLens Spectator View**" button on the right-side panel. Then the program would try to connect to the HoloLens on the Rig.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675735/9e7cf0fe-46f7-11e7-85cf-b5425560f28d.png" width="80">
+</p>
+
+5. If the connection succeeded, an echo text "**HoloLens connected**" would show up. Otherwise, "**HoloLens offline**" would appear. When connection failed, retry from the first step.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/7636848/26675738/a0084f86-46f7-11e7-8c83-321b2373211e.png" width="320">
+</p>
+
+6. With a successful connection, the program will try to synchronize automatically, and the "**Start Follow**" button would turn blue. You will see from the monitor screen that the real-time Holo Graphics are captured.
+
+7. If you want to synchronize with another HoloLens, you need to:
+  * First click "**Stop Follow**" to stop synchronization.
+  * Then Click "**Download Anchor**".
+  * Upon success, the position of the HoloGraphics would change and the synchronization would start automatically.
+  * If an alert of anchor not positioned appears, it means the spacial information scanned by the two HoloLens is different. You need to move the HoloLens to do a rescan until the alert disappears.
+
+8. There is a MR preview window in the upper right corner. You can click the "**Full Screen**" button to make it display in Full-Screen Mode, and to exit press the "**Esc**" key on the keyboard. You can also click "**hide/show Preview**" to hide or show the Preview window.
+9. To record a MR video, click "**Begin Capture**". And a red "**REC**" sign would appear on the window as an indication. To finish recording, click "**Stop Capture**", and you can see the video file at the path you configured previously.
+10. To capture a screenshot, click "**Take Snap**" to save the captured picture to the same path for video recordings.
+
+> Note: The "**Download Spatial**" button is currently unused.
+
+
 ## Configuration Files
 
 
