@@ -92,7 +92,7 @@
 [trouble_shooting]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting
 [project_enviroment]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#project-environment
 [unity_app_release]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#unity-app-release
-[anchor_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting/_edit#anchor-module
+[anchor_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#anchor-module
 [input_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#input-module
 [collaboration_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#collaboration-module
 [live_module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#live-module
