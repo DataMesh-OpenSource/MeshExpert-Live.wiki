@@ -546,7 +546,7 @@ Cursor helps users to get accurate gazing positions, much like a mouse cursor. I
 <img src="https://cloud.githubusercontent.com/assets/7636848/26668237/5b900036-46db-11e7-99a0-ecb854d17490.png" width="320">
 </p>
 
-  When the focus moved away from the Cube, the cursor restore to normal.
+5. When the focus moved away from the Cube, the cursor would restore to normal.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/7636848/26668239/5daaa1dc-46db-11e7-9004-ce9c7c8893a7.png" width="500">
