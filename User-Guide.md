@@ -86,7 +86,7 @@ Workstation access steps are as follows:
 ### Usage Guide for MeshExpert Installer
 Installation steps are as follows:
 1) Open MeshExpert Installer.exe and install according to guide.  If an old version has ever been installed, please unload it.
-2) Restart the system or open Start MeshExpert in DataMesh Catalog on Satrt Menu to restart service.
+2) Restart the system or open Start MeshExpert in DataMesh Catalog on Start Menu to restart service.
 After installation, DataMesh Catalog will be produced on Start Menu, including relevant operations on Re start and Stop service as well as some demo programs. Click Start Service of MeshExpert, wait for a while and open the browser, input localhost, then click Enter.  If there is a log-in page, you succeed to start service.
 Stop and Restart service can be achieved by respectively clicking Stop MeshExpert and Restart MeshExpert in DataMesh Catalog.
 
@@ -244,7 +244,7 @@ When users choose app programs to be installed, the system will change parameter
 <img src="https://cloud.githubusercontent.com/assets/17921380/26627737/05251cac-462e-11e7-946d-a464e8f59816.png" width="500"><p align="center">
 
 * Upgrade
-When the installed apps in hololens calls for update, we shall click Update and update them to the latest versions in Application.
+When the installed apps in holoLens calls for update, we shall click Update and update them to the latest versions in Application.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26658751/d1a45e3a-469e-11e7-80c8-4da0764c278e.png" width="500"><p align="center">
@@ -297,11 +297,11 @@ Steps of moving spatial anchors are as follows:
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26658996/2cc15f38-46a0-11e7-85e3-bc526203e40e.png" width="500"><p align="center">
 
-3) Fix your eyes on “Gaze” Button and Air Tap, you will enter the eyesight movement model and the surrounding environmental net will be displayed in Hololens. The whole object will move as users move their eyes and stay in the environmental net position currently gazed at.
+3) Fix your eyes on “Gaze” Button and Air Tap, you will enter the eyesight movement model and the surrounding environmental net will be displayed in HoloLens. The whole object will move as users move their eyes and stay in the environmental net position currently gazed at.
 i. If there is no environmental net in the currently-gazed position, then the object will float in the direction of eyes three meters away.
 ii. Air Tap again and you will exit the eyesight movement model. Then re-choose the status of the object.
 4) Gaze at “Move” Button in the left and Air Tap, you will enter the manual movement model and movement sign will be displayed on crystalline.
-iii. When using Hololens, please operate the object in a manner of clicking and moving together and adjust the position of the object in the direction of three axis.
+iii. When using HoloLens, please operate the object in a manner of clicking and moving together and adjust the position of the object in the direction of three axis.
 5) Gaze at Rotate”Button and Air Tap, you will enter the manual revolve model and the revolve sign will be displayed above the crystalline.
-iv. When using Hololens, please operate the object in a manner of clicking and moving together and revolve the object in the direction of three axis.
+iv. When using HoloLens, please operate the object in a manner of clicking and moving together and revolve the object in the direction of three axis.
 After adjusting WorldAnchor, Air Tap at the blank area outside the enclosed box, you will exit the Anchor edit model and enclosed box and crystalline will disappear. At the same time, the position of the galaxy will be stored and the galaxy will return to the position if spatial recognition is commensurate after starting HoloLens.
