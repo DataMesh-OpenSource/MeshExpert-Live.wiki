@@ -35,6 +35,7 @@
   - [Collaboration Module][Collaboration-Module]
   - [Live Controller Module][Live-Controller-Module]
   - [Configuration Files][Configuration-Files]
+  - [MEHoloSDK Documentation][MEHoloSDK-Doc]
 * [Trouble Shooting][trouble_shooting]
   - [Project Environment][project_enviroment]
   - [Unity App Release][unity_app_release]
@@ -81,6 +82,7 @@
 [Collaboration-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#collaboration-module
 [Live-Controller-Module]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#live-controller-module
 [Configuration-Files]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#configuration-files
+[MEHoloSDK-Doc]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/METoolkit-Developer-Manual#meholosdk-documentation
 
 [trouble_shooting]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting
 [project_enviroment]: https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Trouble-Shooting#project-environment
