@@ -1,5 +1,3 @@
-# ME Live! Developer Guide
-
 ## Overview
 
 This guide will get you start making your one-stop app with ME-Live!. The ME-Live! is composed of two main products: MeshExpert Suite and [METoolkit](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide/_edit#app-development-with-metoolkit).
