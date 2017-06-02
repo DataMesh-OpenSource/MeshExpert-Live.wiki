@@ -36,14 +36,14 @@ Ways of assembly and connection depend on the site requirements and devices you 
 |**HoloLens stand**    |Fix HoloLens firmly |Aluminium stand offered by DataMesh  |
 |**Digital camera**    |Hot shoe interface for the the convenience of connecting HoloLens|Sony ICLE-6500 + EPZ 16-50|
 |**Tripod/head**       |Support camera and HoloLens firmly|                       |
-|**Other sccessories** |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
+|**Other accessories** |Camera can connect to HoloLens through hot shoe interface|Screws for hot shoe switch|
 
-The assembly process of RIG suite is demonstrated in Picture 3 and steps are as follows:
-1. Fix HoloLens on the stand especially used for it.
-2. Install fixed module of hot shoe of HoloLens’s stand on the bottom of the stand.
+The assembly process of Rig Suite is depicted in Picture 3 and steps are as follows:
+1. Fix HoloLens on the stand which is specifically designed for HoloLens.
+2. Install fixed module of hot shoe at the bottom of the stand.
 3. Place tripod and fix digital camera on the head of tripod.
 4. Fix hot shoe connector on the hot shoe of the camera.
-5. Connect fixed module of hot shoe of HoloLens’s stand to the connector and screw it up.
+5. Connect fixed module of hot shoe to the connector and screw it up.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26623976/0ef5370a-4622-11e7-8cdd-0e59c8ceebee.png" height="500">
