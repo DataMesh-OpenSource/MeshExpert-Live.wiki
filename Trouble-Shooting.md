@@ -30,9 +30,9 @@ a) Check whether MEHolo/AnchorManager/AnchorCamera Object in the scene is active
 
 b) Check whether IP setting of Share Anchor Serve is right.
 
-c) If space information is too big, it will result in failure of uploading. Please remove space information in HoloLens and scan it again to repeat uploading.
+c) If space information is too big, it will result in failure when you upload it. Please remove space information in HoloLens, rescan it, and re-upload.
 
-* **Anchor position is not right after you succeed to downloading it.**
+* **Anchor position is not right after you download it successfully.**
 
 d)It usually because of downloaded space information and space information currently recognized by HoloLens are not commensurate. So WorldAnchor cannot be located (if downloading Anchor on Live, no special hint will appear in such a state). Please try to move HoloLens in all directions. When space information is recognized to be commensurate, Anchor object will return to the right position.
 
