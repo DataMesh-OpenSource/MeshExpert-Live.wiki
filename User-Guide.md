@@ -59,7 +59,7 @@ You can install the app by using MeshExpert manager.
 > Remark: please confirm whether the app version is a match for the version of METoolkit in use.
 ## Workstation Installation
 ### Hardware Requirements
-To meet the need of 3D synthesis and recording of ME-Live！, Workstation is required to be capable of certain calculations. MeshExpert Suite offered by DataMesh is preferred.
+To meet the need of 3D synthesis and recording of ME-Live!, Workstation is required to be capable of certain demanding calculations. The MeshExpert Suite offered by DataMesh is preferred.
 If you need to assemble Workstation by yourselves, please refer to the following recommended hardware specifications.
 
 | item                   | specification                             |   remark   |
