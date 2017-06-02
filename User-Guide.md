@@ -19,9 +19,9 @@ ME-Live! contains two mains parts, collaboration and live streaming. The collabo
 
 ## RIG Installation
 ### Function
-Rig is used for getting the real-life pictures and some location information and delivering this information to Workstation to carry out real-time synthesis.
+Rig is used for obtaining the real-world images and location information and further delivering them to Workstation in order to carry out real-time synthesis.
 ### Composition
-ME-Live! Rig is composed of the following components:
+ME-Live! Rig is constituted of the following main components:
 * Digital camera/vidicon
 * HoloLens
 * Tripod
