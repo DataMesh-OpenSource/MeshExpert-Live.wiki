@@ -2,7 +2,7 @@
 
 This guide walks you through the process of building your one-stop app using ME-Live!. The ME-Live! is composed of two main products: MeshExpert Suite and [METoolkit](https://github.com/DataMesh-OpenSource/MeshExpert-Live/wiki/Developer-Guide/_edit#app-development-with-metoolkit).
 
-MeshExpert Suite provides you with a way to use amazing features of ME-Live!, like the following:
+MeshExpert Suite provides you with a way to use amazing features of ME-Live!.
     
 + Uploading resources synchronously
 + Multi-device graphic collaboration
