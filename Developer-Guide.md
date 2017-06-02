@@ -37,8 +37,6 @@ As for Live RIG hardware configuration and installation configuration, please re
 
 The required devices (HoloLens, Surface, IPhone/IPad and Android Phone) and its quantity are determined by your needs, but it is recommended to prepare a Hololens for the purpose of debugging.
 
-> You can choose Hololens, Surface, IPhone/IPad, Android Phone and the quantity according to specific requirements for apps, but it’s recommended to prepare a Hololens for app adjustment during the development.
-
 ### Software Requirement
 
 ME-Live! Development environment can be directly set up on Live Workstation host so that you can easily debug your app using MeshExpert suite.
