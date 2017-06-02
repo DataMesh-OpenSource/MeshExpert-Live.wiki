@@ -61,7 +61,7 @@ Please use Unity 5.5 or later to develop your apps. (Unity 5.5.1 recommended).
 
 What you'll need is Visual Studio 2015 Community V3 or later. Check out [Windows Dev Center](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools#immersive_headset_development_.28minimum.29) for details.
 
-> Make sure that you have the latest Windows 10 SDK installed. Otherwise you cannot use the HoloLens to debug your app.
+> Making sure you have the latest Windows 10 SDK installed. Otherwise you cannot use the HoloLens to debug your app.
 
 #### METoolkit
 
