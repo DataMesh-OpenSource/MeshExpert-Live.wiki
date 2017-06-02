@@ -110,19 +110,19 @@ Visit http://localhost/admin and you will enter the interface of Adding License 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26624939/1bf7ebde-4625-11e7-9041-33c7c065e4bc.png" width="500">
 
-After adding, click License in the left column when the page turns, then you will see your License information as depicted in the following picture, and you can manage your License here, including update and deletion.
+After adding, click License in the left column after the page forwarded, then you will see your License information as depicted in the following picture, and you can manage your License here, such as update, delete and renewal online.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26624973/3ff8609a-4625-11e7-82ac-d4742a526059.png" width="500">
 
 ### Managing
-You can manage your License on License interface, including its update, deletion and on-line subscription renewal.
+You can manage your License on License interface, including update, delete and online subscription renewal.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26625004/5c8f8526-4625-11e7-84bc-8b5eb88b5e47.png" width="500">
 
-If your original License has been outdated or you have already bought a new License, you can update it through License Update.
-You can delete your current License through License Deletion.
+If your original License has been expired or you have already bought a new License, you can update it through License Update.
+You can delete your current License through delete.
 ## Device Management
 You can manage HoloLens, app release and installation, License functions and partial packaging of Windows Device Portal API through Management.
 ### Adding
