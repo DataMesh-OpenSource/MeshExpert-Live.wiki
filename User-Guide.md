@@ -51,7 +51,7 @@ The assembly process of Rig Suite is depicted in Picture 3 and steps are as foll
 </p>
 
 ### Installation of Relevant Rig Software
-A kind of app is required to be installed on HoloLens to send necessary messages to Workstation.
+A special app need to be installed on HoloLens in order to send necessary messages to Workstation.
 This program is generally used as it can be a match for any ME-Live! Workstation app developed by METoolkit.
 You can find the app from MeshExpert suite or download the corresponding version from Git. Website is: https://github.com/DataMesh-OpenSource/MeshExpert-Live
 
