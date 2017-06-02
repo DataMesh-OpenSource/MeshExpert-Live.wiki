@@ -1,5 +1,5 @@
 ## Overview
-ME-Live! includes a complete set of hardware, support software and apps. This guide will firstly give description of specification of hardware devices and it installation instructions; then it will introduce you how to use the system, including license installation and management, management of HoloLens device and app installation and management; lastly it will show some built-in demo apps.
+ME-Live! includes a complete set of hardwares, supporting softwares and apps. This guide will firstly give you the detailed specifications of hardware devices and their installation instructions; then it will introduce you how to use the system, including license installation and management, management of HoloLens device and app installation and management; lastly it will show some built-in demo apps.
 ## System Structure
 ME-Live! is made up of two parts:
   * <b>Live Rig</b>: a set of movable video device with a function of getting  video and location information of the real world.
