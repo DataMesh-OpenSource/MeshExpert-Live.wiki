@@ -256,12 +256,12 @@ If  the current Server Ip of users  changes, we shall click Configure to change 
 <img src="https://cloud.githubusercontent.com/assets/17921380/26658793/02051f24-469f-11e7-868f-d77ccb526029.png" width="500"><p align="center">
 
 ## Uninstall
-Find Uninstall in DataMesh Catalog on Start menu and click it to unload it. If Uninstall cannot found on Start menu, please enter Installation Catalog and find Uninstall.exe to unload it by double click.
-> Remark: Uninstall MeshExpert will result in removal of all data, including app data and License.  If these data are very important to you, please be sure to make a back-up.
+Find Uninstall in DataMesh Catalog on Start menu and click it to uninstall it. If you cannot find Uninstall on Start menu, please enter installation directory to find Uninstall.exe, and uninstall it by double click the Uninstall.exe.
+> Remark: Uninstall MeshExpert will result in removal of all data, including app data and License.  If these data are very important to you, please make sure that you already backed it up.
 ## Built-in Apps
 ### SolarSystemExplorer
-We have installed a built-in app as an example for your reference.  In the example, we have achieved the most fundamental sharing and scene synchronization of spatial anchors.
-We will introduce to you details about how to use this app in the following part:
+We have installed a built-in app as an example for your reference.  In this example, we have achieved the most fundamental sharing and scene synchronization of spatial anchors.
+We will introduce you the details about how to use this app in the following part:
 Open SolarSystemExplorer App, you will see the whole solar system in front of your eyes:
 
 <p align="center">
