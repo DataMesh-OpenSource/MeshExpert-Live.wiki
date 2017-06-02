@@ -93,12 +93,12 @@ Stop and Restart service can be achieved by respectively clicking Stop MeshExper
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26624704/45838afe-4624-11e7-8132-aa1a492c7060.png" </p>
 
-If video compression is included in the program, GPU compression shall be in default use. If the machine does not have a video card or cannot use GPU for other reasons, we can conduct CPU video compression by changing configuration The method is:enter Installation Catalog and set C:\Program Files\MeshExpert by default, then enter HoloServer\hlstrans\configs,
+The GPU compression is preferred when performing video compression operation in the program. If the machine does not have video card or cannot use GPU for certain reasons, we can conduct CPU video compression by changing configuration. You can change it by following following instructions: enter Installation directory (C:\Program Files\MeshExpert by default), and then enter HoloServer\hlstrans\configs,
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26624857/cecb141c-4624-11e7-8d3d-9d6562d508c1.png" width="500">
 
-Open config.toml Document, find ‘use_gpu’ option and modify its number to be false.
+Open config.toml Document, find ‘use_gpu’ option, and change its value to be false.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/17921380/26624884/e4f40b9a-4624-11e7-8880-a1d926487f33.png" width="500">
