@@ -124,9 +124,9 @@ You can manage your License on License interface, including update, delete and o
 If your original License has been expired or you have already bought a new License, you can update it through License Update.
 You can delete your current License through delete.
 ## Device Management
-You can manage HoloLens, app release and installation, License functions and partial packaging of Windows Device Portal API through Management.
+You can manage HoloLens, app release and installation and License functions through Management which is comprised of some Windows Device Portal API
 ### Adding
-Device management part provides operations of adding, deletion and management on HoloLens and other devices. Specific operations are as follows:
+Device management part provides operations of add, delete and management on HoloLens and other devices. Specific operations are as follows:
 On the condition that legal License is acquired and added, you shall visit http://<YOUR_SERVER_IP>/admin and you will see a page similar to the following one:
 
 <p align="center">
