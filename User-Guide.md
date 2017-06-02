@@ -15,7 +15,7 @@ ME-Live! is made up of two parts:
 <img src="https://cloud.githubusercontent.com/assets/17921380/26623110/4165487c-461f-11e7-8182-a06471b19726.png" width="500">
 <p align="center"><em>ME-Live! Inner Workings</em></p>
 </p>
-ME-Live! includes collaboration and live streaming. Multiple devices can deliver messages to each other in collaboration by HoloServer so as to achieve real-time synchronization of scenes on these devices;  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by HoloLens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
+ME-Live! contains two mains parts, collaboration and live streaming. The collaboration within multiple devices which is achieved by delivering messages between involved devices through HoloServer, makes real-time synchronization of scenes on these devices a reality.  Through camera shooting and collecting real-life scenes as well as getting the mapping of spatial position by HoloLens on the tripod at the same time, live streaming of scenes can be achieved as long as scenes and mapping are input to Live Controller in Workstation to carry out real-time 3D synthesis and then output onto screens through HDMI interface.
 
 ## RIG Installation
 ### Function
