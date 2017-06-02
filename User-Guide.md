@@ -28,8 +28,8 @@ ME-Live! Rig is constituted of the following main components:
 * Accessories for fixing
 > Remark: HoloLens here is responsible for providing site position information. You can replace it with other devices which also can provide position information if you want. Besides, If you don't need real-time synchronization of site position information, such as fixing the camera stand, you can completely leave HoloLens alone.
 ### Assembly
-Assembly is aimed to fixing the complete set of device firmly so as to reduce unstable factors, such as shake, when using it.
-Ways of assembly and connection will be different as requirements for site and devices chosen are different. If devices not recommended are chosen, please adjust the way of connection by yourselves.
+Assembly is aimed to fixing the complete set of device firmly, so as to reduce unstable factors during usage, such as shaking.
+Ways of assembly and connection depend on the site requirements and devices you choose. If you want to choose some non-recommended devices, you may need to know how to connect them together.
 
 | item                 | Function           |   specification   |
 |:--------------------:|:------------------|:-----------------------------------|
