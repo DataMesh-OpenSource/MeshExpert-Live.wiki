@@ -22,7 +22,7 @@ The ME-Live! development environment, which can be installed on a single node (r
 | Live Rig | One set | Synthesize the 3D hologrms| Required |
 | HoloLens | At least one set | Debug and release your mix-reality apps | Required |
 | Surface | Optional | Debug and release UWP apps | Optional |
-| IPhone/IPad | Optional | Debug and release IOS virtual-reality apps | Optional |
+| IPhone/IPad | Optional | Debug and release iOS virtual-reality apps | Optional |
 | Android | Optional | Debug and release Android apps | Optional |
 
 Live Workstation can directly, without MeshExpert Suite, serve as the development environment for the host. It’s recommended to use high-performance desktop host and the basic hardware requirements are as follows:
